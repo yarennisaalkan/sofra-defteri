@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tüm Tarifler | Sofra Defteri</title>
+  <meta name="description" content="Tarif arama, kategori, süre ve zorluk filtreleri.">
+  <meta name="theme-color" content="#e94d6a">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Sofra Defteri</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="tarifler.html" aria-current="page">Tarifler</a></li>
+          <li><a href="favoriler.html">Favorilerim <span class="fav-count" data-fav-count hidden>0</span></a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-button" href="tarifler.html#ara" aria-label="Tariflerde ara"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#search"></use></svg></a>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Koyu temayı aç/kapat" aria-pressed="false">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="img/icons.svg#moon"></use></svg><svg class="icon icon-sun" aria-hidden="true"><use href="img/icons.svg#sun"></use></svg>
+        </button>
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="img/icons.svg#menu"></use></svg><svg class="icon icon-close" aria-hidden="true"><use href="img/icons.svg#close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Sayfa konumu">
+          <ol><li><a href="index.html">Ana Sayfa</a></li><li aria-current="page">Tarifler</li></ol>
+        </nav>
+        <h1 id="listing-title">Tüm Tarifler</h1>
+        <p>Ada ya da malzemeye göre arayın; kategori, süre ve zorluğa göre süzün.</p>
+      </div>
+    </header>
+
+    <div class="container listing">
+        <div class="toolbar">
+          <div class="search-field">
+            <svg class="icon" aria-hidden="true"><use href="img/icons.svg#search"></use></svg>
+            <label class="visually-hidden" for="ara">Tarif veya malzeme ara</label>
+            <input class="input" type="search" id="ara" placeholder="Tarif ya da malzeme ara (ör. patlıcan)" autocomplete="off" maxlength="50">
+          </div>
+          <button class="btn btn--ghost filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#filter"></use></svg> Filtrele</button>
+          <div>
+            <label class="visually-hidden" for="sort">Sırala</label>
+            <select class="input" id="sort">
+              <option value="default">Önerilen sıralama</option>
+              <option value="name">Ada göre (A–Z)</option>
+              <option value="time-asc">Süreye göre (kısa → uzun)</option>
+              <option value="time-desc">Süreye göre (uzun → kısa)</option>
+            </select>
+          </div>
+        </div>
+
+      <aside class="filters" id="filters" aria-label="Filtreler">
+        <form id="filter-form">
+          <fieldset class="filter-group">
+            <legend>Kategori</legend>
+            <div id="category-options"></div>
+          </fieldset>
+
+          <fieldset class="filter-group">
+            <legend>Hazırlama süresi</legend>
+            <label class="option"><input type="radio" name="time" value="" checked><span>Fark etmez</span></label>
+            <label class="option"><input type="radio" name="time" value="30"><span>30 dakika ve altı</span></label>
+            <label class="option"><input type="radio" name="time" value="60"><span>1 saat ve altı</span></label>
+            <label class="option"><input type="radio" name="time" value="61"><span>1 saatten uzun</span></label>
+          </fieldset>
+
+          <fieldset class="filter-group">
+            <legend>Zorluk</legend>
+            <label class="option"><input type="checkbox" name="difficulty" value="Kolay"><span>Kolay</span></label>
+            <label class="option"><input type="checkbox" name="difficulty" value="Orta"><span>Orta</span></label>
+            <label class="option"><input type="checkbox" name="difficulty" value="Zor"><span>Zor</span></label>
+          </fieldset>
+
+          <button class="btn btn--ghost btn--block" type="reset" id="reset-filters">Filtreleri temizle</button>
+        </form>
+      </aside>
+
+      <section aria-labelledby="listing-title">
+        <div class="result-bar">
+          <p class="result-count" id="result-count" aria-live="polite">Tarifler yükleniyor…</p>
+          <div class="active-filters" id="active-filters"></div>
+        </div>
+
+        <div class="card-grid" id="recipe-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section>
+          <p class="footer-brand"><img src="img/logo.svg" alt="" width="32" height="32"> Sofra Defteri</p>
+          <p>Türk mutfağının sevilen tariflerini ölçüleri ve püf noktalarıyla bir araya getiren bir tarif defteri.</p>
+        </section>
+        <section>
+          <h2>Keşfet</h2>
+          <ul class="footer-links">
+            <li><a href="tarifler.html">Tüm tarifler</a></li>
+            <li><a href="tarifler.html?sure=30">30 dakikada hazır</a></li>
+            <li><a href="favoriler.html">Favorilerim</a></li>
+            <li><a href="iletisim.html">Tarif öner</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Kategoriler</h2>
+          <ul class="footer-links">
+            <li><a href="tarifler.html?kategori=corbalar">Çorbalar</a></li>
+            <li><a href="tarifler.html?kategori=ana-yemekler">Ana Yemekler</a></li>
+            <li><a href="tarifler.html?kategori=zeytinyaglilar">Zeytinyağlılar</a></li>
+            <li><a href="tarifler.html?kategori=hamur-isleri">Hamur İşleri</a></li>
+            <li><a href="tarifler.html?kategori=tatlilar">Tatlılar</a></li>
+            <li><a href="tarifler.html?kategori=kahvaltilik">Kahvaltılık</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Kaynaklar</h2>
+          <p>Yemek fotoğrafları <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> üzerinden, Creative Commons lisanslarıyla kullanılmıştır. Ansiklopedi bilgileri <a href="https://tr.wikipedia.org/" target="_blank" rel="noopener">Vikipedi</a> API'sinden alınır.</p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Sofra Defteri</p>
+        <p>Yaren Nisa Alkan · CEN303 Web Mobil Programlama dönem projesi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Sayfanın başına dön"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#arrow-up"></use></svg></button>
+
+  <script src="js/app.js"></script>
+  <script src="js/recipes.js"></script>
+</body>
+</html>
