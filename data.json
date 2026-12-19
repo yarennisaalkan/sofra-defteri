@@ -1,0 +1,2330 @@
+{
+ "site": "Sofra Defteri",
+ "categories": [
+  {
+   "name": "Çorbalar",
+   "slug": "corbalar",
+   "cover": "img/tarifler/mercimek-corbasi.jpg",
+   "description": "Sofranın sıcak başlangıcı"
+  },
+  {
+   "name": "Ana Yemekler",
+   "slug": "ana-yemekler",
+   "cover": "img/tarifler/hunkar-begendi.jpg",
+   "description": "Etli, sebzeli tencere ve fırın yemekleri"
+  },
+  {
+   "name": "Zeytinyağlılar",
+   "slug": "zeytinyaglilar",
+   "cover": "img/tarifler/yaprak-sarma.jpg",
+   "description": "Soğuk servis edilen hafif lezzetler"
+  },
+  {
+   "name": "Hamur İşleri",
+   "slug": "hamur-isleri",
+   "cover": "img/tarifler/lahmacun.jpg",
+   "description": "Börek, pide ve fırından çıkanlar"
+  },
+  {
+   "name": "Tatlılar",
+   "slug": "tatlilar",
+   "cover": "img/tarifler/baklava.jpg",
+   "description": "Şerbetliler, sütlüler ve fazlası"
+  },
+  {
+   "name": "Kahvaltılık",
+   "slug": "kahvaltilik",
+   "cover": "img/tarifler/menemen.jpg",
+   "description": "Güne güzel başlamak için"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "mercimek-corbasi",
+   "name": "Mercimek Çorbası",
+   "category": "Çorbalar",
+   "time": 35,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Mercimek çorbası",
+   "summary": "Lokantaların vazgeçilmezi; limon ve pul biberli tereyağıyla kadife kıvamında bir çorba.",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "kırmızı mercimek"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "havuç"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "patates"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "un"
+    },
+    {
+     "amount": 6,
+     "unit": "su bardağı",
+     "name": "sıcak su veya et suyu"
+    },
+    {
+     "amount": 1,
+     "unit": "çay kaşığı",
+     "name": "tuz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "karabiber, pul biber, limon"
+    }
+   ],
+   "steps": [
+    "Mercimeği bol suda yıkayıp süzün.",
+    "Soğanı tereyağında pembeleşene kadar kavurun, unu ekleyip kokusu çıkana kadar karıştırın.",
+    "Doğranmış havuç, patates, mercimek ve sıcak suyu ekleyin; kapağı aralık 25 dakika pişirin.",
+    "Blenderdan geçirip tuz ve karabiberle tatlandırın, kıvamı koyuysa biraz su ekleyin.",
+    "Servis ederken üzerine pul biberli kızdırılmış tereyağı gezdirin, yanına limon koyun."
+   ],
+   "tip": "Unu kavurmak çorbaya lokanta usulü pürüzsüz kıvamı verir.",
+   "image": "img/tarifler/mercimek-corbasi.jpg",
+   "imageAlt": "Kasede limon ve ekmekle servis edilmiş mercimek çorbası",
+   "imageCredit": {
+    "author": "Stolbovsky",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercimek_soup_Istanbul.jpg"
+   }
+  },
+  {
+   "id": "ezogelin-corbasi",
+   "name": "Ezogelin Çorbası",
+   "category": "Çorbalar",
+   "time": 40,
+   "servings": 6,
+   "difficulty": "Kolay",
+   "region": "Gaziantep",
+   "wikiTitle": "Ezogelin çorbası",
+   "summary": "Mercimek, bulgur ve pirincin naneyle buluştuğu, efsanesi kadar lezzetli bir Antep çorbası.",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "kırmızı mercimek"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "pilavlık bulgur"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "pirinç"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "biber salçası"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "kuru nane"
+    },
+    {
+     "amount": 7,
+     "unit": "su bardağı",
+     "name": "sıcak su"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, pul biber"
+    }
+   ],
+   "steps": [
+    "Mercimek, bulgur ve pirinci yıkayın.",
+    "Soğanı tereyağında kavurun, salçaları ekleyip 1 dakika çevirin.",
+    "Bakliyatları ve sıcak suyu ekleyin, kısık ateşte 30 dakika pişirin.",
+    "Nane ve pul biberi az tereyağında kızdırıp çorbaya ekleyin, tuzunu ayarlayın."
+   ],
+   "tip": "Ezogelin blenderdan geçirilmez; tanelerin hissedilmesi bu çorbanın karakteridir.",
+   "image": "img/tarifler/ezogelin-corbasi.jpg",
+   "imageAlt": "Ekmek sepeti yanında bir kase ezogelin çorbası",
+   "imageCredit": {
+    "author": "Matt Krause from Istanbul, Turkey",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ezogelin_soup,_bread,_and_water.jpg"
+   }
+  },
+  {
+   "id": "yayla-corbasi",
+   "name": "Yayla Çorbası",
+   "category": "Çorbalar",
+   "time": 30,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Yayla çorbası",
+   "summary": "Yoğurt, pirinç ve naneli tereyağı; kış akşamlarının ferahlatıcı sıcak çorbası.",
+   "ingredients": [
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "pirinç"
+    },
+    {
+     "amount": 5,
+     "unit": "su bardağı",
+     "name": "su"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "yoğurt"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "yumurta sarısı"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "kuru nane"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz"
+    }
+   ],
+   "steps": [
+    "Pirinci suyla yumuşayana kadar haşlayın.",
+    "Yoğurt, yumurta sarısı ve unu ayrı bir kapta çırpın.",
+    "Haşlama suyundan birkaç kepçe alıp yoğurtlu karışıma azar azar ekleyerek ılıştırın.",
+    "Karışımı tencereye yavaşça dökün ve sürekli karıştırarak bir taşım kaynatın.",
+    "Naneyi tereyağında kızdırıp üzerine gezdirin."
+   ],
+   "tip": "Yoğurdu ılıştırmadan eklerseniz çorba keser; acele etmeyin.",
+   "image": "img/tarifler/yayla-corbasi.jpg",
+   "imageAlt": "Beyaz kasede naneli yayla çorbası",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yayla_chorba.jpg"
+   }
+  },
+  {
+   "id": "tarhana-corbasi",
+   "name": "Tarhana Çorbası",
+   "category": "Çorbalar",
+   "time": 20,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "İç Anadolu",
+   "wikiTitle": "Tarhana",
+   "summary": "Yazdan hazırlanan ev tarhanasıyla dakikalar içinde hazır, mis kokulu Anadolu çorbası.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "yemek kaşığı",
+     "name": "ev tarhanası"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 5,
+     "unit": "su bardağı",
+     "name": "sıcak su"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "kuru nane"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, pul biber"
+    }
+   ],
+   "steps": [
+    "Tarhanayı 1 su bardağı ılık suda 10 dakika bekletin.",
+    "Tereyağında salçayı kavurun, kalan suyu ekleyin.",
+    "Tarhanayı topaklanmaması için çırparak ekleyin.",
+    "Kısık ateşte karıştırarak 10 dakika pişirin; nane ve pul biberle servis edin."
+   ],
+   "tip": "Tarhanayı önceden ıslatmak topaklanmayı tamamen önler.",
+   "image": "img/tarifler/tarhana-corbasi.jpg",
+   "imageAlt": "Derin tabakta sıcak tarhana çorbası",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarhana_soup_in_Ankara.jpg"
+   }
+  },
+  {
+   "id": "domates-corbasi",
+   "name": "Kaşarlı Domates Çorbası",
+   "category": "Çorbalar",
+   "time": 25,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": null,
+   "summary": "Olgun domatesin tatlılığı ve üzerinde eriyen kaşarla çocukların da sevdiği bir çorba.",
+   "ingredients": [
+    {
+     "amount": 5,
+     "unit": "adet",
+     "name": "olgun domates"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "un"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "süt"
+    },
+    {
+     "amount": 4,
+     "unit": "su bardağı",
+     "name": "sıcak su"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "rendelenmiş kaşar"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, karabiber"
+    }
+   ],
+   "steps": [
+    "Domatesleri rendeleyin.",
+    "Tereyağında unu kavurun, salçayı ekleyin.",
+    "Domates ve sıcak suyu ekleyip 15 dakika pişirin.",
+    "Sütü yavaşça ekleyip bir taşım kaynatın, tuzunu ayarlayın.",
+    "Kaselere paylaştırıp üzerine kaşar serpin."
+   ],
+   "tip": "Domatesler ekşiyse bir tutam şeker dengeyi kurar.",
+   "image": "img/tarifler/domates-corbasi.jpg",
+   "imageAlt": "Beyaz kasede turuncu domates çorbası",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Turkish_style.jpg"
+   }
+  },
+  {
+   "id": "karniyarik",
+   "name": "Karnıyarık",
+   "category": "Ana Yemekler",
+   "time": 60,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Karnıyarık",
+   "summary": "Kızartılmış patlıcanların kıymalı harçla buluştuğu, fırından mis gibi çıkan klasik.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "adet",
+     "name": "bostan patlıcan"
+    },
+    {
+     "amount": 250,
+     "unit": "gram",
+     "name": "dana kıyma"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "sivri biber"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 2,
+     "unit": "diş",
+     "name": "sarımsak"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "sıcak su"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "sıvı yağ, tuz, karabiber, maydanoz"
+    }
+   ],
+   "steps": [
+    "Patlıcanları alacalı soyup tuzlu suda 20 dakika bekletin, kurulayıp kızartın.",
+    "Soğanı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin.",
+    "Sarımsak, biber ve küp domatesi ekleyin; tuz ve karabiberle tatlandırın.",
+    "Patlıcanların ortasını kaşıkla açıp harcı doldurun, üzerine domates ve biber dilimi koyun.",
+    "Salçalı sıcak suyu tepsiye dökün, 180 derece fırında 25 dakika pişirin."
+   ],
+   "tip": "Patlıcanı kızartmak yerine fırınlarsanız daha hafif bir karnıyarık elde edersiniz.",
+   "image": "img/tarifler/karniyarik.jpg",
+   "imageAlt": "Kıymalı harçla doldurulmuş, üzerinde domates ve biber olan karnıyarık",
+   "imageCredit": {
+    "author": "William Neuheisel from DC, US",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karn%C4%B1yar%C4%B1k_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421044715).jpg"
+   }
+  },
+  {
+   "id": "hunkar-begendi",
+   "name": "Hünkâr Beğendi",
+   "category": "Ana Yemekler",
+   "time": 90,
+   "servings": 4,
+   "difficulty": "Zor",
+   "region": "İstanbul",
+   "wikiTitle": "Hünkârbeğendi",
+   "summary": "Közlenmiş patlıcan beğendi yatağında ağır ağır pişmiş kuzu eti; saray mutfağının incisi.",
+   "ingredients": [
+    {
+     "amount": 500,
+     "unit": "gram",
+     "name": "kuzu but (kuşbaşı)"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 4,
+     "unit": "adet",
+     "name": "bostan patlıcan"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "un"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "süt"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "rendelenmiş kaşar"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, karabiber"
+    }
+   ],
+   "steps": [
+    "Eti kendi suyunu çekene kadar kavurun, soğanı ekleyin.",
+    "Salça ve domatesi ekleyip üzerini geçecek kadar sıcak su ile 1 saat pişirin.",
+    "Patlıcanları közleyin, kabuklarını soyup ince kıyın.",
+    "Tereyağında unu kavurun, sütü ekleyip beşamel hazırlayın; patlıcan ve kaşarı katın.",
+    "Beğendiyi tabağa yayıp ortasına eti koyarak servis edin."
+   ],
+   "tip": "Közlenen patlıcanı limonlu suda bekletirseniz beğendi kararmaz.",
+   "image": "img/tarifler/hunkar-begendi.jpg",
+   "imageAlt": "Bakır tabakta patlıcan beğendi üzerinde kuzu eti",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%BCnkarbe%C4%9Fendi.jpg"
+   }
+  },
+  {
+   "id": "kuru-fasulye",
+   "name": "Kuru Fasulye",
+   "category": "Ana Yemekler",
+   "time": 120,
+   "servings": 6,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Kuru fasulye",
+   "summary": "Pilavın en sadık eşi; tereyağlı, salçalı, ağır ateşte pişmiş milli yemek.",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "kuru fasulye"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "biber salçası"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 200,
+     "unit": "gram",
+     "name": "kuşbaşı et (isteğe bağlı)"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, pul biber"
+    }
+   ],
+   "steps": [
+    "Fasulyeyi bir gece önceden bol suda ıslatın.",
+    "Ertesi gün suyunu değiştirip 15 dakika haşlayın, süzün.",
+    "Tereyağında eti ve soğanı kavurun, salçaları ekleyin.",
+    "Fasulye ve üzerini 3 parmak geçecek sıcak suyu ekleyin.",
+    "Kısık ateşte fasulyeler yumuşayana kadar 1,5 saat pişirin."
+   ],
+   "tip": "Tuzu pişirmenin sonunda ekleyin; erken tuz fasulyenin kabuğunu sertleştirir.",
+   "image": "img/tarifler/kuru-fasulye.jpg",
+   "imageAlt": "Kırmızı örtü üzerinde bir tabak salçalı kuru fasulye",
+   "imageCredit": {
+    "author": "Miansari66",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuru_Fasulye...JPG"
+   }
+  },
+  {
+   "id": "manti",
+   "name": "Kayseri Mantısı",
+   "category": "Ana Yemekler",
+   "time": 120,
+   "servings": 4,
+   "difficulty": "Zor",
+   "region": "Kayseri",
+   "wikiTitle": "Mantı",
+   "summary": "Bir kaşığa kırk tane sığan minik bohçalar; sarımsaklı yoğurt ve kızgın tereyağıyla.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 0.75,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 200,
+     "unit": "gram",
+     "name": "dana kıyma"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan (rendelenmiş)"
+    },
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "yoğurt"
+    },
+    {
+     "amount": 2,
+     "unit": "diş",
+     "name": "sarımsak"
+    },
+    {
+     "amount": 3,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, karabiber, pul biber, kuru nane"
+    }
+   ],
+   "steps": [
+    "Un, yumurta, su ve tuzla sert bir hamur yoğurup 30 dakika dinlendirin.",
+    "Kıyma, soğan, tuz ve karabiberi yoğurun.",
+    "Hamuru ince açıp 2 cm'lik kareler kesin, her birine nohut kadar harç koyup dört ucunu birleştirin.",
+    "Mantıları kaynar tuzlu suda 10 dakika haşlayıp süzün.",
+    "Sarımsaklı yoğurt ve pul biberli, naneli tereyağıyla servis edin."
+   ],
+   "tip": "Hazırladığınız mantıyı tepside dondurup kavanozda saklayabilirsiniz.",
+   "image": "img/tarifler/manti.jpg",
+   "imageAlt": "Yoğurt ve kırmızı soslu Kayseri mantısı",
+   "imageCredit": {
+    "author": "Kızılkum",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_(cropped).jpg"
+   }
+  },
+  {
+   "id": "tas-kebabi",
+   "name": "Tas Kebabı",
+   "category": "Ana Yemekler",
+   "time": 90,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Tas kebabı",
+   "summary": "Lokum gibi pişmiş kuşbaşı et ve sebzeler; yanına pirinç pilavı şart.",
+   "ingredients": [
+    {
+     "amount": 500,
+     "unit": "gram",
+     "name": "dana kuşbaşı"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "havuç"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "patates"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, karabiber, kekik"
+    }
+   ],
+   "steps": [
+    "Eti tereyağında suyunu salıp çekene kadar kavurun.",
+    "Soğanı ekleyip pembeleşene kadar pişirin, salçayı ekleyin.",
+    "Sıcak su ekleyip kapağı kapalı 1 saat pişirin.",
+    "Küp havuç ve patatesi ekleyip 20 dakika daha pişirin.",
+    "Kekik ve karabiberle tatlandırıp pilavla servis edin."
+   ],
+   "tip": "Eti tencereye az az ekleyin ki haşlanmasın, mühürlensin.",
+   "image": "img/tarifler/tas-kebabi.jpg",
+   "imageAlt": "Beyaz tabakta salçalı kuşbaşı tas kebabı",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tas_kebap_(veal).jpg"
+   }
+  },
+  {
+   "id": "izmir-kofte",
+   "name": "İzmir Köfte",
+   "category": "Ana Yemekler",
+   "time": 60,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "İzmir",
+   "wikiTitle": "İzmir köfte",
+   "summary": "Fırında domates sosuyla pişen köfte, patates ve biber; pazar sofralarının yıldızı.",
+   "ingredients": [
+    {
+     "amount": 400,
+     "unit": "gram",
+     "name": "kıyma"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 1,
+     "unit": "dilim",
+     "name": "bayat ekmek"
+    },
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "patates"
+    },
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "sivri biber"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "kimyon, tuz, karabiber"
+    }
+   ],
+   "steps": [
+    "Kıyma, rendelenmiş soğan, ıslatılmış ekmek ve baharatları yoğurun.",
+    "Uzun köfteler yapıp tavada hafifçe mühürleyin.",
+    "Patatesleri elma dilimi kesip yağda hafifçe kızartın.",
+    "Tepsiye köfte, patates, biber ve domatesi sırayla dizin.",
+    "Salçalı sıcak suyu üzerine dökün, 200 derecede 25 dakika pişirin."
+   ],
+   "tip": "Köfte harcını buzdolabında 30 dakika dinlendirmek dağılmasını önler.",
+   "image": "img/tarifler/izmir-kofte.jpg",
+   "imageAlt": "Patates ve biberle pişmiş İzmir köfte",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Izmir_k%C3%B6fte.jpg"
+   }
+  },
+  {
+   "id": "imam-bayildi",
+   "name": "İmam Bayıldı",
+   "category": "Zeytinyağlılar",
+   "time": 75,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Ege",
+   "wikiTitle": "İmambayıldı",
+   "summary": "Bol soğanlı, zeytinyağında ağır ağır pişen patlıcan; soğuk servis edilen bir ziyafet.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "adet",
+     "name": "bostan patlıcan"
+    },
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 4,
+     "unit": "diş",
+     "name": "sarımsak"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "sivri biber"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "zeytinyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, maydanoz"
+    }
+   ],
+   "steps": [
+    "Patlıcanları alacalı soyup tuzlu suda bekletin, kurulayıp zeytinyağında çevirin.",
+    "Piyazlık soğan ve sarımsağı zeytinyağında yumuşatın.",
+    "Domates, biber, şeker ve tuzu ekleyip 5 dakika pişirin, maydanozu katın.",
+    "Patlıcanları yarıp harcı doldurun, tencereye dizin.",
+    "Yarım su bardağı su ekleyip kısık ateşte 40 dakika pişirin; soğuyunca servis edin."
+   ],
+   "tip": "Zeytinyağlılar bir gece dinlenince çok daha lezzetli olur.",
+   "image": "img/tarifler/imam-bayildi.jpg",
+   "imageAlt": "Soğanlı domatesli harçla doldurulmuş imam bayıldı ve yanında pilav",
+   "imageCredit": {
+    "author": "AlexanderVanLoon",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG"
+   }
+  },
+  {
+   "id": "yaprak-sarma",
+   "name": "Zeytinyağlı Yaprak Sarma",
+   "category": "Zeytinyağlılar",
+   "time": 120,
+   "servings": 6,
+   "difficulty": "Zor",
+   "region": "Ege",
+   "wikiTitle": "Sarma",
+   "summary": "Parmak inceliğinde sarılmış, limonlu ve baharatlı iç pilavlı asma yaprakları.",
+   "ingredients": [
+    {
+     "amount": 250,
+     "unit": "gram",
+     "name": "salamura asma yaprağı"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "pirinç"
+    },
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "zeytinyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "dolmalık fıstık"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "kuş üzümü"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "tarçın"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "yenibahar"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "limon"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, şeker, taze nane, dereotu"
+    }
+   ],
+   "steps": [
+    "Yaprakları sıcak suda bekletip tuzunu alın.",
+    "Soğanı zeytinyağında kavurun, fıstık, pirinç ve kuş üzümünü ekleyin.",
+    "Baharatlar, tuz, şeker ve yarım bardak sıcak su ekleyip suyunu çektirin; otları katın.",
+    "Yaprakların damarlı yüzüne harç koyup sıkıca sarın.",
+    "Tencereye dizip üzerine limon dilimleri ve su ekleyin, kısık ateşte 45 dakika pişirin."
+   ],
+   "tip": "Sarmaların üzerine ters bir tabak kapatırsanız pişerken açılmazlar.",
+   "image": "img/tarifler/yaprak-sarma.jpg",
+   "imageAlt": "Tabakta dizili zeytinyağlı yaprak sarmalar",
+   "imageCredit": {
+    "author": "Garrett Ziegler",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vi%C5%9Fneli_Yaprak_Sarma.jpg"
+   }
+  },
+  {
+   "id": "zeytinyagli-enginar",
+   "name": "Zeytinyağlı Enginar",
+   "category": "Zeytinyağlılar",
+   "time": 50,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Ege",
+   "wikiTitle": "Zeytinyağlı yemekler",
+   "summary": "Bahar sofralarının ferah yıldızı; garnitürlü, dereotlu ve limonlu enginar.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "adet",
+     "name": "enginar çanağı"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "garnitür (bezelye, havuç, patates)"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 0.33,
+     "unit": "su bardağı",
+     "name": "zeytinyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "limon"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, dereotu"
+    }
+   ],
+   "steps": [
+    "Enginarları limonlu suda bekletin.",
+    "Soğanı zeytinyağında kavurun, garnitürü ekleyin.",
+    "Enginarları tencereye dizip ortalarına garnitürü paylaştırın.",
+    "Limon suyu, şeker, tuz ve 1 su bardağı su ekleyin.",
+    "Kısık ateşte 35 dakika pişirin, soğuyunca dereotuyla servis edin."
+   ],
+   "tip": "Pişerken üzerine pişirme kâğıdı kapatmak enginarın kararmasını önler.",
+   "image": "img/tarifler/zeytinyagli-enginar.jpg",
+   "imageAlt": "Garnitürlü zeytinyağlı enginar, limon ve salatalıkla",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Enginar.jpg"
+   }
+  },
+  {
+   "id": "barbunya-pilaki",
+   "name": "Barbunya Pilaki",
+   "category": "Zeytinyağlılar",
+   "time": 50,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "İstanbul",
+   "wikiTitle": "Pilaki",
+   "summary": "Havuçlu, patatesli ve sarımsaklı; meyhane sofralarının sevilen soğuk mezesi.",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "haşlanmış barbunya"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "havuç"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "patates"
+    },
+    {
+     "amount": 3,
+     "unit": "diş",
+     "name": "sarımsak"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "domates salçası"
+    },
+    {
+     "amount": 0.33,
+     "unit": "su bardağı",
+     "name": "zeytinyağı"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, şeker, maydanoz"
+    }
+   ],
+   "steps": [
+    "Soğan ve sarımsağı zeytinyağında kavurun.",
+    "Küp havuç ve patatesi ekleyip birkaç dakika çevirin.",
+    "Salçayı ekleyin, barbunya ve 1,5 su bardağı sıcak suyu katın.",
+    "Tuz ve bir tutam şeker ekleyip 30 dakika pişirin.",
+    "Soğuyunca maydanozla servis edin."
+   ],
+   "tip": "Kuru barbunya kullanacaksanız bir gece önceden ıslatıp haşlayın.",
+   "image": "img/tarifler/barbunya-pilaki.jpg",
+   "imageAlt": "Fırın kabında maydanozlu barbunya pilaki",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barbunya_pilaki.jpg"
+   }
+  },
+  {
+   "id": "taze-fasulye",
+   "name": "Zeytinyağlı Taze Fasulye",
+   "category": "Zeytinyağlılar",
+   "time": 50,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Zeytinyağlı yemekler",
+   "summary": "Yazın en sevilen tenceresi; domatesle kendi suyunda pişen çıtır taze fasulye.",
+   "ingredients": [
+    {
+     "amount": 500,
+     "unit": "gram",
+     "name": "taze fasulye"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 0.33,
+     "unit": "su bardağı",
+     "name": "zeytinyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz"
+    }
+   ],
+   "steps": [
+    "Fasulyelerin uçlarını ayıklayıp ikiye bölün.",
+    "Yemeklik doğranmış soğanı tencerenin dibine yayın, üzerine fasulyeleri koyun.",
+    "Rendelenmiş domates, zeytinyağı, şeker, tuz ve yarım bardak su ekleyin.",
+    "Kapağı kapalı, kısık ateşte 40 dakika pişirin.",
+    "Soğuyunca servis edin."
+   ],
+   "tip": "Şeker fasulyenin rengini canlı tutar, az miktar yeterlidir.",
+   "image": "img/tarifler/taze-fasulye.jpg",
+   "imageAlt": "Domatesli zeytinyağlı taze fasulye",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Etsiz_taze_fasulye.jpg"
+   }
+  },
+  {
+   "id": "lahmacun",
+   "name": "Ev Usulü Lahmacun",
+   "category": "Hamur İşleri",
+   "time": 90,
+   "servings": 6,
+   "difficulty": "Orta",
+   "region": "Güneydoğu Anadolu",
+   "wikiTitle": "Lahmacun",
+   "summary": "İncecik hamur, baharatlı kıyma; maydanoz ve limonla dürüm yapıp afiyetle.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "instant maya"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 250,
+     "unit": "gram",
+     "name": "kıyma"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "sivri biber"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "biber salçası"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, pul biber, isot, maydanoz, limon"
+    }
+   ],
+   "steps": [
+    "Un, maya, su ve tuzla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+    "Soğan, domates ve biberi robottan geçirip kıyma, salça ve baharatlarla yoğurun.",
+    "Hamuru ceviz büyüklüğünde bezelere ayırıp ince açın.",
+    "Harcı hamurun her yerine ince bir tabaka hâlinde yayın.",
+    "En yüksek ısıdaki fırında 6–8 dakika pişirin."
+   ],
+   "tip": "Fırın tepsisini önceden ısıtmak tabanın çıtır olmasını sağlar.",
+   "image": "img/tarifler/lahmacun.jpg",
+   "imageAlt": "Üzerinde yeşillik ve limon olan lahmacun",
+   "imageCredit": {
+    "author": "Wikimedia Commons kullanıcısı",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lahmacun.jpg"
+   }
+  },
+  {
+   "id": "su-boregi",
+   "name": "Su Böreği",
+   "category": "Hamur İşleri",
+   "time": 150,
+   "servings": 8,
+   "difficulty": "Zor",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Su böreği",
+   "summary": "Haşlanmış yufkalarla katlanan, peynirli ve tereyağlı; sabır isteyen ama değen börek.",
+   "ingredients": [
+    {
+     "amount": 5,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 4,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "tuz"
+    },
+    {
+     "amount": 200,
+     "unit": "gram",
+     "name": "beyaz peynir"
+    },
+    {
+     "amount": 1,
+     "unit": "demet",
+     "name": "maydanoz"
+    },
+    {
+     "amount": 150,
+     "unit": "gram",
+     "name": "tereyağı"
+    }
+   ],
+   "steps": [
+    "Un, yumurta, ılık su ve tuzla ele yapışmayan sert bir hamur yoğurup 10 bezeye ayırın, 30 dakika dinlendirin.",
+    "Bezeleri tepsi büyüklüğünde açın.",
+    "Her yufkayı kaynar suda 1 dakika haşlayıp soğuk suya alın.",
+    "Tepsiye yufkaları eritilmiş tereyağı sürerek dizin, ortasına peynirli harcı koyun.",
+    "Üstünü kapatıp 190 derecede kızarana kadar 40 dakika pişirin."
+   ],
+   "tip": "İlk ve son yufkayı haşlamadan kullanmak böreğe çıtır bir kabuk verir.",
+   "image": "img/tarifler/su-boregi.jpg",
+   "imageAlt": "Tepside üzeri kızarmış su böreği",
+   "imageCredit": {
+    "author": "Maderibeyza",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Su_B%C3%B6re%C4%9Fi.JPG"
+   }
+  },
+  {
+   "id": "gozleme",
+   "name": "Peynirli Gözleme",
+   "category": "Hamur İşleri",
+   "time": 45,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "İç Anadolu",
+   "wikiTitle": "Gözleme",
+   "summary": "Sacda pişmiş, içi peynirli ve maydanozlu; köy kahvaltılarının efsanesi.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 1,
+     "unit": "çay kaşığı",
+     "name": "tuz"
+    },
+    {
+     "amount": 200,
+     "unit": "gram",
+     "name": "beyaz peynir"
+    },
+    {
+     "amount": 0.5,
+     "unit": "demet",
+     "name": "maydanoz"
+    },
+    {
+     "amount": 3,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    }
+   ],
+   "steps": [
+    "Un, su ve tuzla yumuşak bir hamur yoğurup 20 dakika dinlendirin.",
+    "Hamuru 4 bezeye ayırıp oklava ile ince açın.",
+    "Yarısına peynir ve maydanozu serpip katlayın.",
+    "Kızgın tavada iki yüzünü de tereyağı sürerek pişirin."
+   ],
+   "tip": "Hamuru dinlendirmek açarken yırtılmasını önler.",
+   "image": "img/tarifler/gozleme.jpg",
+   "imageAlt": "Tahta üzerinde peynirli gözleme dilimleri",
+   "imageCredit": {
+    "author": "Maderibeyza",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme.JPG"
+   }
+  },
+  {
+   "id": "pogaca",
+   "name": "Yumuşacık Poğaça",
+   "category": "Hamur İşleri",
+   "time": 60,
+   "servings": 12,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Poğaça",
+   "summary": "Pastane usulü, ağızda dağılan peynirli poğaça; çayın en iyi arkadaşı.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "yoğurt"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "sıvı yağ"
+    },
+    {
+     "amount": 1,
+     "unit": "paket",
+     "name": "kabartma tozu"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 150,
+     "unit": "gram",
+     "name": "beyaz peynir"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, çörek otu"
+    }
+   ],
+   "steps": [
+    "Yoğurt, yağ, yumurta akı, tuz ve kabartma tozunu karıştırın.",
+    "Unu azar azar ekleyerek ele yapışmayan yumuşak bir hamur yoğurun.",
+    "Ceviz büyüklüğünde parçalar alıp içine peynir koyarak kapatın.",
+    "Üzerine yumurta sarısı sürüp çörek otu serpin.",
+    "180 derecede üzeri kızarana kadar 25 dakika pişirin."
+   ],
+   "tip": "Hamuru fazla yoğurmayın; poğaçanın yumuşaklığı buna bağlıdır.",
+   "image": "img/tarifler/pogaca.jpg",
+   "imageAlt": "Tabakta çörek otlu poğaçalar",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_pogachas.jpg"
+   }
+  },
+  {
+   "id": "pide",
+   "name": "Kıymalı Pide",
+   "category": "Hamur İşleri",
+   "time": 90,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Karadeniz",
+   "wikiTitle": "Pide",
+   "summary": "Kayık şeklinde, çıtır kenarlı ve kıymalı; fırından çıkar çıkmaz tereyağıyla.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "instant maya"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 250,
+     "unit": "gram",
+     "name": "kıyma"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "kuru soğan"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "domates"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "sivri biber"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, karabiber"
+    }
+   ],
+   "steps": [
+    "Un, maya, su ve tuzla hamur yoğurup 1 saat mayalandırın.",
+    "Kıymayı soğan, domates ve biberle hafifçe kavurup baharatlayın.",
+    "Hamuru 4'e bölüp uzun oval açın, harcı ortasına yayın.",
+    "Kenarlarını kıvırıp uçlarını birleştirerek kayık şekli verin.",
+    "220 derecede 12–15 dakika pişirip tereyağı sürün."
+   ],
+   "tip": "Harcı tamamen soğumadan hamura koymayın, hamur yumuşar.",
+   "image": "img/tarifler/pide.jpg",
+   "imageAlt": "Kıymalı pide dilimleri ve közlenmiş biber",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_pide_with_ground_beef.jpg"
+   }
+  },
+  {
+   "id": "baklava",
+   "name": "Ev Baklavası",
+   "category": "Tatlılar",
+   "time": 120,
+   "servings": 12,
+   "difficulty": "Zor",
+   "region": "Gaziantep",
+   "wikiTitle": "Baklava",
+   "summary": "Kat kat ince yufka, bol cevizli ya da fıstıklı; şerbetiyle çıtır çıtır bayram tatlısı.",
+   "ingredients": [
+    {
+     "amount": 40,
+     "unit": "adet",
+     "name": "baklavalık yufka"
+    },
+    {
+     "amount": 250,
+     "unit": "gram",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "iri çekilmiş ceviz"
+    },
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "su"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "limon suyu"
+    }
+   ],
+   "steps": [
+    "Şeker ve suyu 10 dakika kaynatın, limon suyunu ekleyip soğumaya bırakın.",
+    "Tepsiyi yağlayıp yufkaların yarısını her birine tereyağı sürerek dizin.",
+    "Cevizi serpin, kalan yufkaları aynı şekilde dizin.",
+    "Baklava dilimi şeklinde kesip üzerine kalan tereyağını dökün.",
+    "180 derecede altın rengi olana kadar 45 dakika pişirin, sıcak baklavaya soğuk şerbeti dökün."
+   ],
+   "tip": "Sıcak tatlıya soğuk şerbet ya da soğuk tatlıya sıcak şerbet: baklava ancak böyle çıtır kalır.",
+   "image": "img/tarifler/baklava.jpg",
+   "imageAlt": "Fıstıklı baklava dilimleri",
+   "imageCredit": {
+    "author": "Sakaman",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baklava(1).png"
+   }
+  },
+  {
+   "id": "kunefe",
+   "name": "Künefe",
+   "category": "Tatlılar",
+   "time": 40,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Hatay",
+   "wikiTitle": "Künefe",
+   "summary": "Tel kadayıfın arasında uzayan peynir, üstünde antep fıstığı; sıcak sıcak yenir.",
+   "ingredients": [
+    {
+     "amount": 250,
+     "unit": "gram",
+     "name": "tel kadayıf"
+    },
+    {
+     "amount": 200,
+     "unit": "gram",
+     "name": "tuzsuz künefe peyniri"
+    },
+    {
+     "amount": 100,
+     "unit": "gram",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "su"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "birkaç damla limon suyu, antep fıstığı"
+    }
+   ],
+   "steps": [
+    "Şeker ve suyu kaynatın, limon damlatıp soğumaya bırakın.",
+    "Kadayıfı kıyıp eritilmiş tereyağıyla iyice ovalayın.",
+    "Tepsiye kadayıfın yarısını bastırın, peyniri yayın, kalanıyla kapatın.",
+    "Kısık ateşte iki yüzü de kızarana kadar pişirin.",
+    "Sıcak künefeye soğuk şerbeti dökün, fıstıkla süsleyip hemen servis edin."
+   ],
+   "tip": "Peyniri bir gece suda bekletmek tuzunu alır ve daha iyi uzamasını sağlar.",
+   "image": "img/tarifler/kunefe.jpg",
+   "imageAlt": "Tepsi içinde fıstıklı künefe",
+   "imageCredit": {
+    "author": "Basak",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe_20230904.jpg"
+   }
+  },
+  {
+   "id": "sutlac",
+   "name": "Fırın Sütlaç",
+   "category": "Tatlılar",
+   "time": 60,
+   "servings": 6,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Sütlaç",
+   "summary": "Üzeri kızarmış, kremamsı ve hafif; tarçın serpmeden olmaz.",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "litre",
+     "name": "süt"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "pirinç"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "su"
+    },
+    {
+     "amount": 0.75,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "pirinç unu"
+    },
+    {
+     "amount": 1,
+     "unit": "paket",
+     "name": "vanilya"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tarçın"
+    }
+   ],
+   "steps": [
+    "Pirinci suyla, suyunu çekene kadar haşlayın.",
+    "Sütü ekleyip kaynayana kadar karıştırın, şekeri ekleyin.",
+    "Pirinç ununu az sütle açıp tencereye ekleyin, 10 dakika koyulaştırın.",
+    "Vanilyayı ekleyip fırın kaplarına paylaştırın.",
+    "Kapları su dolu tepsiye dizip fırının üst ızgarasında üzeri kızarana kadar pişirin."
+   ],
+   "tip": "Kapların su dolu tepsiye konması sütlacın alttan yanmasını önler.",
+   "image": "img/tarifler/sutlac.jpg",
+   "imageAlt": "Toprak kasede fıstıklı fırın sütlaç",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_(Hamsik%C3%B6y).jpg"
+   }
+  },
+  {
+   "id": "kazandibi",
+   "name": "Kazandibi",
+   "category": "Tatlılar",
+   "time": 50,
+   "servings": 6,
+   "difficulty": "Orta",
+   "region": "İstanbul",
+   "wikiTitle": "Kazandibi",
+   "summary": "Altı karamelize, üstü muhallebi; Osmanlı saray mutfağından kalma ince bir lezzet.",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "litre",
+     "name": "süt"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 3,
+     "unit": "yemek kaşığı",
+     "name": "pirinç unu"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "buğday nişastası"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "paket",
+     "name": "vanilya"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "pudra şekeri, tarçın"
+    }
+   ],
+   "steps": [
+    "Süt, şeker, pirinç unu ve nişastayı çırparak koyu bir muhallebi pişirin; vanilyayı ekleyin.",
+    "Tepsiyi tereyağıyla yağlayıp üzerine pudra şekeri serpin.",
+    "Muhallebiyi tepsiye dökün.",
+    "Tepsiyi ocağın üzerinde döndürerek alt kısmı karamelleşene kadar yakın.",
+    "Soğuyunca buzdolabında dinlendirin, rulo yapıp tarçınla servis edin."
+   ],
+   "tip": "Tepsinin altını eşit yakmak için ocakta sürekli döndürün.",
+   "image": "img/tarifler/kazandibi.jpg",
+   "imageAlt": "Altı karamelize olmuş bir dilim kazandibi",
+   "imageCredit": {
+    "author": "Basak",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kazandibi_2023.jpg"
+   }
+  },
+  {
+   "id": "revani",
+   "name": "Revani",
+   "category": "Tatlılar",
+   "time": 55,
+   "servings": 12,
+   "difficulty": "Kolay",
+   "region": "Ege",
+   "wikiTitle": "Revani (tatlı)",
+   "summary": "İrmikli, portakal kokulu ve şerbetli; yumuşacık bir kek tatlısı.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "yoğurt"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "irmik"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "sıvı yağ"
+    },
+    {
+     "amount": 1,
+     "unit": "paket",
+     "name": "kabartma tozu"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "portakal kabuğu rendesi"
+    },
+    {
+     "amount": 2.5,
+     "unit": "su bardağı",
+     "name": "şerbet için şeker"
+    },
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "şerbet için su"
+    }
+   ],
+   "steps": [
+    "Şerbet için şeker ve suyu kaynatıp ılımaya bırakın.",
+    "Yumurta ve şekeri köpürene kadar çırpın.",
+    "Yoğurt, yağ, portakal kabuğu, irmik, un ve kabartma tozunu ekleyin.",
+    "Yağlanmış tepsiye döküp 180 derecede 30 dakika pişirin.",
+    "Sıcak revaniye ılık şerbeti dökün, soğuyunca dilimleyin."
+   ],
+   "tip": "Şerbeti azar azar dökün ki kek eşit emsin.",
+   "image": "img/tarifler/revani.jpg",
+   "imageAlt": "Tabakta hindistan cevizi serpilmiş bir dilim revani",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Revani_from_Turkey.jpg"
+   }
+  },
+  {
+   "id": "asure",
+   "name": "Aşure",
+   "category": "Tatlılar",
+   "time": 180,
+   "servings": 12,
+   "difficulty": "Zor",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Aşure",
+   "summary": "Buğday, nohut, fasulye ve kuru meyveler; paylaşmanın ve bereketin tatlısı.",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "aşurelik buğday"
+    },
+    {
+     "amount": 10,
+     "unit": "su bardağı",
+     "name": "su"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "haşlanmış nohut"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "haşlanmış kuru fasulye"
+    },
+    {
+     "amount": 10,
+     "unit": "adet",
+     "name": "kuru kayısı"
+    },
+    {
+     "amount": 10,
+     "unit": "adet",
+     "name": "kuru incir"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "kuru üzüm"
+    },
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "portakal kabuğu"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "ceviz, nar, tarçın"
+    }
+   ],
+   "steps": [
+    "Buğdayı bir gece önceden ıslatın, ertesi gün süzüp 10 su bardağı suyla yumuşayana kadar yaklaşık 1,5 saat haşlayın.",
+    "Doğranmış kayısı, incir ve üzümü ekleyin.",
+    "Nohut, fasulye, şeker ve portakal kabuğunu ekleyip 20 dakika pişirin.",
+    "Kıvamı koyulaşınca kaselere paylaştırın.",
+    "Soğuyunca ceviz, nar ve tarçınla süsleyin."
+   ],
+   "tip": "Aşure soğudukça koyulaşır; ocaktan biraz sulu almanız gerekir.",
+   "image": "img/tarifler/asure.jpg",
+   "imageAlt": "Nar ve cevizle süslenmiş bir kase aşure",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A%C5%9Fure.jpg"
+   }
+  },
+  {
+   "id": "kabak-tatlisi",
+   "name": "Kabak Tatlısı",
+   "category": "Tatlılar",
+   "time": 90,
+   "servings": 6,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Kabak tatlısı",
+   "summary": "Kendi suyunda şekerle pişen bal kabağı; tahin ve ceviz ile kış sofrasının rengi.",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "kilogram",
+     "name": "bal kabağı"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tahin, dövülmüş ceviz"
+    }
+   ],
+   "steps": [
+    "Kabağı soyup iri dilimler hâlinde kesin.",
+    "Tencereye dizip üzerine şekeri serpin, bir gece bekletin.",
+    "Ertesi gün kendi suyunda kısık ateşte 1 saat pişirin.",
+    "Soğuyunca tahin ve cevizle servis edin."
+   ],
+   "tip": "Kabağın bir gece şekerle bekletilmesi su eklemeye gerek bırakmaz.",
+   "image": "img/tarifler/kabak-tatlisi.jpg",
+   "imageAlt": "Cevizli kabak tatlısı dilimleri",
+   "imageCredit": {
+    "author": "Biser Todorov",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_pumpkin.jpg"
+   }
+  },
+  {
+   "id": "lokma",
+   "name": "Lokma",
+   "category": "Tatlılar",
+   "time": 60,
+   "servings": 8,
+   "difficulty": "Orta",
+   "region": "İzmir",
+   "wikiTitle": "Lokma",
+   "summary": "Dışı çıtır içi yumuşak, şerbetli mayalı hamur topları; İzmir'in hayır tatlısı.",
+   "ingredients": [
+    {
+     "amount": 2.5,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "instant maya"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "şerbet için şeker"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "şerbet için su"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "kızartmak için sıvı yağ, tarçın"
+    }
+   ],
+   "steps": [
+    "Şerbeti kaynatıp soğumaya bırakın.",
+    "Un, maya, şeker ve ılık suyla akışkan bir hamur hazırlayıp 1 saat mayalandırın.",
+    "Elinizi ıslatıp hamuru avucunuzdan sıkarak kaşıkla kızgın yağa bırakın.",
+    "Lokmaları altın rengi olana kadar kızartın.",
+    "Sıcak lokmaları soğuk şerbete atıp çıkarın, tarçınla servis edin."
+   ],
+   "tip": "Yağın ısısı orta olmalı; çok kızgın yağda içi çiğ kalır.",
+   "image": "img/tarifler/lokma.jpg",
+   "imageAlt": "Şerbetli, altın renginde lokmalar",
+   "imageCredit": {
+    "author": "elif ayse",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam%27dan_lokma_tatlisi.jpg"
+   }
+  },
+  {
+   "id": "sekerpare",
+   "name": "Şekerpare",
+   "category": "Tatlılar",
+   "time": 60,
+   "servings": 20,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Şekerpare",
+   "summary": "Bademli, irmikli kurabiye tatlısı; şerbetini çekince yumuşacık olur.",
+   "ingredients": [
+    {
+     "amount": 125,
+     "unit": "gram",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "pudra şekeri"
+    },
+    {
+     "amount": 1,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "irmik"
+    },
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "paket",
+     "name": "kabartma tozu"
+    },
+    {
+     "amount": 20,
+     "unit": "adet",
+     "name": "badem"
+    },
+    {
+     "amount": 2.5,
+     "unit": "su bardağı",
+     "name": "şerbet için şeker"
+    },
+    {
+     "amount": 2.5,
+     "unit": "su bardağı",
+     "name": "şerbet için su"
+    }
+   ],
+   "steps": [
+    "Şerbeti kaynatıp soğumaya bırakın.",
+    "Tereyağı, pudra şekeri ve yumurtayı krema kıvamına getirin.",
+    "İrmik, un ve kabartma tozunu ekleyip yumuşak bir hamur yoğurun.",
+    "Ceviz büyüklüğünde toplar yapıp ortalarına badem bastırın.",
+    "180 derecede 25 dakika pişirin; sıcakken soğuk şerbeti dökün."
+   ],
+   "tip": "Şerbeti döktükten sonra en az 2 saat bekletin.",
+   "image": "img/tarifler/sekerpare.jpg",
+   "imageAlt": "Bademli şekerpare tatlıları",
+   "imageCredit": {
+    "author": "Violetamyftari",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheqerpare_me_bajame.JPG"
+   }
+  },
+  {
+   "id": "menemen",
+   "name": "Menemen",
+   "category": "Kahvaltılık",
+   "time": 15,
+   "servings": 2,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Menemen (yemek)",
+   "summary": "Domates, biber ve yumurta; soğanlı mı soğansız mı tartışmasının bitmediği klasik.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "olgun domates"
+    },
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "sivri biber"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, pul biber"
+    }
+   ],
+   "steps": [
+    "Biberleri ince doğrayıp tereyağında yumuşatın.",
+    "Rendelenmiş domatesi ekleyip suyunu çekene kadar pişirin.",
+    "Yumurtaları kırıp hafifçe karıştırın.",
+    "Yumurta istediğiniz kıvama gelince tavada servis edin."
+   ],
+   "tip": "Yumurtayı çok karıştırmayın; menemen kremamsı kalmalı.",
+   "image": "img/tarifler/menemen.jpg",
+   "imageAlt": "Bakır sahanda domatesli menemen",
+   "imageCredit": {
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg"
+   }
+  },
+  {
+   "id": "cilbir",
+   "name": "Çılbır",
+   "category": "Kahvaltılık",
+   "time": 15,
+   "servings": 2,
+   "difficulty": "Orta",
+   "region": "İstanbul",
+   "wikiTitle": "Çılbır",
+   "summary": "Sarımsaklı yoğurdun üzerinde poşe yumurta ve kızgın tereyağı; Osmanlı'dan kalma.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 1.5,
+     "unit": "su bardağı",
+     "name": "süzme yoğurt"
+    },
+    {
+     "amount": 1,
+     "unit": "diş",
+     "name": "sarımsak"
+    },
+    {
+     "amount": 2,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 1,
+     "unit": "yemek kaşığı",
+     "name": "sirke"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, pul biber"
+    }
+   ],
+   "steps": [
+    "Yoğurdu ezilmiş sarımsak ve tuzla çırpıp tabaklara yayın.",
+    "Kaynayan suya sirke ekleyip girdap oluşturun.",
+    "Yumurtaları tek tek ortaya bırakıp 3 dakika pişirin.",
+    "Yumurtaları yoğurdun üzerine alın.",
+    "Pul biberi tereyağında kızdırıp üzerine gezdirin."
+   ],
+   "tip": "Yumurtalar ne kadar tazeyse poşe o kadar düzgün olur.",
+   "image": "img/tarifler/cilbir.jpg",
+   "imageAlt": "Yoğurt üzerinde poşe yumurta ve kızgın tereyağı",
+   "imageCredit": {
+    "author": "Premshree Pillai from Brooklyn, NY, US",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%87%C4%B1lb%C4%B1r_with_duck-fat_saut%C3%A9ed_Ramps_(14826584557).jpg"
+   }
+  },
+  {
+   "id": "pisi",
+   "name": "Pişi",
+   "category": "Kahvaltılık",
+   "time": 75,
+   "servings": 6,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Pişi",
+   "summary": "Kızgın yağda kabaran mayalı hamur; peynir ve reçelle kahvaltı keyfi.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "instant maya"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "ılık süt"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "ılık su"
+    },
+    {
+     "amount": 1,
+     "unit": "tatlı kaşığı",
+     "name": "toz şeker"
+    },
+    {
+     "amount": 1,
+     "unit": "çay kaşığı",
+     "name": "tuz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "kızartmak için sıvı yağ"
+    }
+   ],
+   "steps": [
+    "Tüm malzemelerle yumuşak bir hamur yoğurun.",
+    "Üzerini örtüp 1 saat mayalandırın.",
+    "Bezeler yapıp elinizle yassılaştırın, ortalarını parmakla delin.",
+    "Kızgın yağda iki yüzü de kızarana kadar pişirin."
+   ],
+   "tip": "Ellerinizi yağlarsanız hamur yapışmaz ve şekil vermek kolaylaşır.",
+   "image": "img/tarifler/pisi.jpg",
+   "imageAlt": "Kızarmış pişi hamurları",
+   "imageCredit": {
+    "author": "Vidor",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Boortsog.JPG"
+   }
+  },
+  {
+   "id": "kuymak",
+   "name": "Kuymak",
+   "category": "Kahvaltılık",
+   "time": 20,
+   "servings": 4,
+   "difficulty": "Orta",
+   "region": "Karadeniz",
+   "wikiTitle": "Kuymak",
+   "summary": "Mısır unu, tereyağı ve uzayan peynir; Karadeniz yaylalarından sofraya.",
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "yemek kaşığı",
+     "name": "tereyağı"
+    },
+    {
+     "amount": 4,
+     "unit": "yemek kaşığı",
+     "name": "mısır unu"
+    },
+    {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "su"
+    },
+    {
+     "amount": 200,
+     "unit": "gram",
+     "name": "Trabzon çeçil peyniri"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz"
+    }
+   ],
+   "steps": [
+    "Tereyağını tavada eritip mısır ununu ekleyin, kokusu çıkana kadar kavurun.",
+    "Suyu ekleyip sürekli karıştırın.",
+    "Kıvamı koyulaşınca peyniri ekleyin.",
+    "Peynir eriyip tereyağı yüzeye çıkana kadar karıştırmadan pişirin."
+   ],
+   "tip": "Tereyağı yüzeye çıktığında kuymak hazırdır.",
+   "image": "img/tarifler/kuymak.jpg",
+   "imageAlt": "Tavadan uzayan peynirli kuymak",
+   "imageCredit": {
+    "author": "Basak",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuymak,_2020.jpg"
+   }
+  },
+  {
+   "id": "mucver",
+   "name": "Mücver",
+   "category": "Kahvaltılık",
+   "time": 30,
+   "servings": 4,
+   "difficulty": "Kolay",
+   "region": "Tüm Türkiye",
+   "wikiTitle": "Mücver",
+   "summary": "Kabak, dereotu ve beyaz peynirle tavada kızaran hafif ve pratik lezzet.",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "adet",
+     "name": "kabak"
+    },
+    {
+     "amount": 2,
+     "unit": "adet",
+     "name": "yumurta"
+    },
+    {
+     "amount": 0.5,
+     "unit": "su bardağı",
+     "name": "un"
+    },
+    {
+     "amount": 100,
+     "unit": "gram",
+     "name": "beyaz peynir"
+    },
+    {
+     "amount": 3,
+     "unit": "dal",
+     "name": "taze soğan"
+    },
+    {
+     "amount": 0.5,
+     "unit": "demet",
+     "name": "dereotu"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "tuz, karabiber, sıvı yağ"
+    }
+   ],
+   "steps": [
+    "Kabakları rendeleyip suyunu iyice sıkın.",
+    "Yumurta, un, peynir ve doğranmış otlarla karıştırın.",
+    "Kızgın yağa kaşıkla bırakıp iki yüzünü de kızartın.",
+    "Kâğıt havluya alıp sarımsaklı yoğurtla servis edin."
+   ],
+   "tip": "Kabağın suyunu iyi sıkmazsanız mücver dağılır.",
+   "image": "img/tarifler/mucver.jpg",
+   "imageAlt": "Tabakta kızarmış kabak mücverleri",
+   "imageCredit": {
+    "author": "William Neuheisel from DC, US",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421047753).jpg"
+   }
+  }
+ ]
+}
