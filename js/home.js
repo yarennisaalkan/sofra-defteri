@@ -97,7 +97,10 @@
       [categoryGrid, dessertGrid, quickGrid].forEach((grid) => grid.removeAttribute('aria-busy'));
     } catch (error) {
       SD.renderDataError(categoryGrid, init);
-      [dessertGrid, quickGrid].forEach((grid) => grid.replaceChildren());
+      [dessertGrid, quickGrid].forEach((grid) => {
+        grid.replaceChildren();
+        grid.removeAttribute('aria-busy');
+      });
       dailyBox.replaceChildren();
     }
   }

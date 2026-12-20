@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tüm Tarifler | Sofra Defteri</title>
   <meta name="description" content="Tarif arama, kategori, süre ve zorluk filtreleri.">
-  <meta name="theme-color" content="#e94d6a">
+  <meta name="theme-color" content="#d33858">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img src="img/logo.svg" alt="Sofra Defteri logosu: buharı tüten kırmızı bir çorba kâsesi" width="36" height="36">
+        <img src="img/logo.svg" alt="Sofra Defteri logosu: pembe zemin üzerinde buharı tüten bir çorba kâsesi" width="36" height="36">
         <span>Sofra Defteri</span>
       </a>
 
@@ -56,23 +56,23 @@
     </header>
 
     <div class="container listing">
-        <div class="toolbar">
-          <div class="search-field">
-            <svg class="icon" aria-hidden="true"><use href="img/icons.svg#search"></use></svg>
-            <label class="visually-hidden" for="ara">Tarif veya malzeme ara</label>
-            <input class="input" type="search" id="ara" placeholder="Tarif ya da malzeme ara (ör. patlıcan)" autocomplete="off" maxlength="50">
-          </div>
-          <button class="btn btn--ghost filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#filter"></use></svg> Filtrele</button>
-          <div>
-            <label class="visually-hidden" for="sort">Sırala</label>
-            <select class="input" id="sort">
-              <option value="default">Önerilen sıralama</option>
-              <option value="name">Ada göre (A–Z)</option>
-              <option value="time-asc">Süreye göre (kısa → uzun)</option>
-              <option value="time-desc">Süreye göre (uzun → kısa)</option>
-            </select>
-          </div>
+      <div class="toolbar">
+        <div class="search-field">
+          <svg class="icon" aria-hidden="true"><use href="img/icons.svg#search"></use></svg>
+          <label class="visually-hidden" for="ara">Tarif veya malzeme ara</label>
+          <input class="input" type="search" id="ara" placeholder="Tarif ya da malzeme ara (ör. patlıcan)" autocomplete="off" maxlength="50">
         </div>
+        <button class="btn btn--ghost filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#filter"></use></svg> Filtrele</button>
+        <div>
+          <label class="visually-hidden" for="sort">Sırala</label>
+          <select class="input" id="sort">
+            <option value="default">Önerilen sıralama</option>
+            <option value="name">Ada göre (A–Z)</option>
+            <option value="time-asc">Süreye göre (kısa → uzun)</option>
+            <option value="time-desc">Süreye göre (uzun → kısa)</option>
+          </select>
+        </div>
+      </div>
 
       <aside class="filters" id="filters" aria-label="Filtreler">
         <form id="filter-form">
@@ -96,7 +96,7 @@
             <label class="option"><input type="checkbox" name="difficulty" value="Zor"><span>Zor</span></label>
           </fieldset>
 
-          <button class="btn btn--ghost btn--block" type="reset" id="reset-filters">Filtreleri temizle</button>
+          <button class="btn btn--ghost btn--block" type="reset">Filtreleri temizle</button>
         </form>
       </aside>
 
@@ -115,7 +115,7 @@
     <div class="container">
       <div class="footer-grid">
         <section>
-          <p class="footer-brand"><img src="img/logo.svg" alt="Sofra Defteri logosu: buharı tüten kırmızı bir çorba kâsesi" width="32" height="32"> Sofra Defteri</p>
+          <p class="footer-brand"><img src="img/logo.svg" alt="Sofra Defteri logosu: pembe zemin üzerinde buharı tüten bir çorba kâsesi" width="32" height="32"> Sofra Defteri</p>
           <p>Türk mutfağının sevilen tariflerini ölçüleri ve püf noktalarıyla bir araya getiren bir tarif defteri.</p>
         </section>
         <section>
@@ -140,12 +140,12 @@
         </section>
         <section>
           <h2>Kaynaklar</h2>
-          <p>Yemek fotoğrafları <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> üzerinden, Creative Commons lisanslarıyla kullanılmıştır. Ansiklopedi bilgileri <a href="https://tr.wikipedia.org/" target="_blank" rel="noopener">Vikipedi</a> API'sinden alınır.</p>
+          <p>Yemek fotoğrafları <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> üzerinden, özgür lisanslarla (Creative Commons ya da kamu malı) kullanılmıştır. Ansiklopedi bilgileri <a href="https://tr.wikipedia.org/" target="_blank" rel="noopener">Vikipedi</a> API'sinden alınır.</p>
         </section>
       </div>
       <div class="footer-bottom">
         <p>© <span id="current-year">2026</span> Sofra Defteri</p>
-        <p>Yaren Nisa Alkan · CEN303 Web Mobil Programlama dönem projesi</p>
+        <p>Yaren Nisa Alkan · CEN303 Web Mobil Programlama final projesi</p>
       </div>
     </div>
   </footer>

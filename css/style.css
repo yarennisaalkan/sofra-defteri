@@ -2,8 +2,8 @@
    Sofra Defteri — ana stil dosyası
    Tema: rengârenk bir tarif defteri. Pastel renkler, bantla yapıştırılmış
    fotoğraflar, el yazısı notlar ve çıkartma gibi etiketler.
-   Mobil öncelikli yazılmıştır: temel kurallar telefon içindir,
-   tablet (600px+) ve masaüstü (960px+) kuralları dosyanın sonundadır.
+   Mobil öncelikli yazılmıştır: temel kurallar telefon içindir; tablet (600px+),
+   masaüstü (960px+) ve geniş ekran (1200px+) kuralları dosyanın sonundadır.
 
    1. Değişkenler (açık / koyu tema)
    2. Temel kurallar
@@ -137,7 +137,7 @@ a:hover { color: var(--color-primary-dark); }
   border-radius: 6px;
 }
 
-::selection { background: var(--pastel-butter); color: #4a2a33; }
+::selection { background: var(--pastel-butter); color: var(--color-text); }
 
 /* 3. YARDIMCI SINIFLAR VE SÜSLEMELER --------------------------------------- */
 .container { width: min(100% - 2.5rem, var(--container)); margin-inline: auto; }
@@ -214,7 +214,8 @@ a:hover { color: var(--color-primary-dark); }
 }
 .skip-link:focus { top: 1rem; color: var(--color-on-primary); }
 
-.icon { width: 1.15em; height: 1.15em; flex-shrink: 0; vertical-align: -.2em; }
+/* SVG ikonlar (img/icons.svg sembolleri) çizgi olarak çizilir */
+.icon { width: 1.15em; height: 1.15em; flex-shrink: 0; vertical-align: -.2em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* 4. ÜST BÖLÜM VE MENÜ ----------------------------------------------------- */
 .site-header {
@@ -383,7 +384,7 @@ a:hover { color: var(--color-primary-dark); }
 .btn--ghost:hover, .btn--ghost:focus-visible {
   background: var(--pastel-pink);
   border-color: var(--color-primary);
-  color: var(--color-primary-dark);
+  color: var(--color-primary-text);
 }
 .btn--ghost:active { box-shadow: 0 1px 0 var(--color-line); }
 .btn--ghost.is-active { border-color: var(--color-primary); color: var(--color-primary-text); background: var(--pastel-pink); }
@@ -401,7 +402,7 @@ a:hover { color: var(--color-primary-dark); }
   font: inherit;
   transition: border-color var(--speed), box-shadow var(--speed);
 }
-.input::placeholder { color: var(--color-text-soft); opacity: .8; }
+.input::placeholder { color: var(--color-text-soft); opacity: 1; }
 .input:hover { border-color: color-mix(in srgb, var(--color-primary) 40%, var(--color-line)); }
 .input:focus {
   outline: none;
@@ -444,6 +445,7 @@ select.input {
 .status p:last-child { margin-bottom: 0; }
 .status--error { border-color: var(--color-error); color: var(--color-error); }
 .status-title { font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-text); }
+#recipe-status .status { margin-block: 3rem; }
 
 .spinner {
   width: 42px;
@@ -777,6 +779,7 @@ select.input {
 .fav-button .icon { width: 20px; height: 20px; }
 .fav-button:hover, .fav-button:focus-visible { transform: scale(1.12) rotate(-8deg); color: #e94d6a; }
 .fav-button.is-active { color: #e94d6a; }
+.fav-button.is-active .icon, .btn.is-active .icon-heart { fill: currentColor; }
 
 .fav-button.is-popping { animation: pop .35s ease; }
 
@@ -930,7 +933,7 @@ select.input {
   transform: rotate(1.5deg);
 }
 .recipe-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; }
-.recipe-figure figcaption { margin-top: .6rem; font-size: .78rem; color: #8a6a72; }
+.recipe-figure figcaption { margin-top: .6rem; font-size: .78rem; color: #765760; }
 .recipe-figure figcaption a { color: inherit; }
 
 .recipe-content { display: grid; gap: 2.5rem; padding-block: 1rem 3rem; }
@@ -989,7 +992,6 @@ select.input {
   position: relative;
   counter-increment: step;
   padding-bottom: 1.4rem;
-  transition: opacity var(--speed);
 }
 .step-button {
   display: block;
@@ -1025,7 +1027,7 @@ select.input {
 .step-list li:nth-child(5n+3)::before { background: var(--pastel-mint); }
 .step-list li:nth-child(5n+4)::before { background: var(--pastel-lavender); }
 .step-list li:nth-child(5n)::before { background: var(--pastel-sky); }
-.step-list li.is-done { opacity: .5; }
+.step-list li.is-done .step-button { color: var(--color-text-soft); text-decoration: line-through; }
 .step-list li.is-done::before { content: "✓"; background: var(--color-green); color: #fff; }
 .step-list li:hover::before { background: var(--color-primary); color: var(--color-on-primary); }
 .step-list li.is-done:hover::before { background: var(--color-green); }
@@ -1197,7 +1199,7 @@ textarea.input { resize: vertical; min-height: 140px; }
   border: 0;
   border-radius: 50%;
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-on-primary);
   cursor: pointer;
   box-shadow: 0 4px 0 var(--color-primary-dark), var(--shadow);
   opacity: 0;
@@ -1301,14 +1303,6 @@ textarea.input { resize: vertical; min-height: 140px; }
 
 /* Geniş ekran: 1200px ve üzeri */
 @media (min-width: 1200px) {
-  .listing .card-grid { grid-template-columns: repeat(3, 1fr); }
   .category-grid { grid-template-columns: repeat(6, 1fr); }
   .category-card-body strong { font-size: 1.1rem; }
 }
-
-/* SVG ikon çizgi ayarları (img/icons.svg sembolleri) */
-.icon { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.fav-button.is-active .icon, .btn.is-active .icon-heart { fill: currentColor; }
-
-/* Tarif sayfası yükleniyor / bulunamadı kutusu */
-#recipe-status .status { margin-block: 3rem; }

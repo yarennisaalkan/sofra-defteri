@@ -198,7 +198,7 @@
    "difficulty": "Orta",
    "region": "Tüm Türkiye",
    "wikiTitle": "Yayla çorbası",
-   "summary": "Yoğurt, pirinç ve naneli tereyağı; kış akşamlarının ferahlatıcı sıcak çorbası.",
+   "summary": "Yoğurt, pirinç ve naneli tereyağı; kış akşamlarında içi ısıtan, ekşimsi bir çorba.",
    "ingredients": [
     {
      "amount": 0.5,
@@ -1096,7 +1096,7 @@
    "difficulty": "Kolay",
    "region": "Tüm Türkiye",
    "wikiTitle": "Zeytinyağlı yemekler",
-   "summary": "Yazın en sevilen tenceresi; domatesle kendi suyunda pişen çıtır taze fasulye.",
+   "summary": "Yazın en sevilen tenceresi; domatesle kendi suyunda ağır ağır pişen taze fasulye.",
    "ingredients": [
     {
      "amount": 500,
@@ -1213,7 +1213,7 @@
    "image": "img/tarifler/lahmacun.jpg",
    "imageAlt": "Üzerinde yeşillik ve limon olan lahmacun",
    "imageCredit": {
-    "author": "Wikimedia Commons kullanıcısı",
+    "author": "Rainer Zenz",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lahmacun.jpg"
    }
@@ -2218,7 +2218,7 @@
    "imageAlt": "Kızarmış pişi hamurları",
    "imageCredit": {
     "author": "Vidor",
-    "license": "Public domain",
+    "license": "Kamu malı",
     "source": "https://commons.wikimedia.org/wiki/File:Boortsog.JPG"
    }
   },
@@ -2251,7 +2251,7 @@
     {
      "amount": 200,
      "unit": "gram",
-     "name": "Trabzon çeçil peyniri"
+     "name": "kolot ya da telli peynir"
     },
     {
      "amount": null,
