@@ -542,7 +542,7 @@
    "difficulty": "Kolay",
    "region": "Tüm Türkiye",
    "wikiTitle": "Kuru fasulye",
-   "summary": "Pilavın en sadık eşi; tereyağlı, salçalı, ağır ateşte pişmiş milli yemek.",
+   "summary": "Pilavın en sadık eşi; tereyağlı, salçalı, ağır ateşte pişmiş millî yemek.",
    "ingredients": [
     {
      "amount": 2,
@@ -1498,7 +1498,7 @@
     {
      "amount": 2,
      "unit": "su bardağı",
-     "name": "iri çekilmiş ceviz ya da antep fıstığı"
+     "name": "iri çekilmiş ceviz ya da Antep fıstığı"
     },
     {
      "amount": 3,
@@ -1541,7 +1541,7 @@
    "difficulty": "Orta",
    "region": "Hatay",
    "wikiTitle": "Künefe",
-   "summary": "Tel kadayıfın arasında uzayan peynir, üstünde antep fıstığı; sıcak sıcak yenir.",
+   "summary": "Tel kadayıfın arasında uzayan peynir, üstünde Antep fıstığı; sıcak sıcak yenir.",
    "ingredients": [
     {
      "amount": 250,
@@ -1571,7 +1571,7 @@
     {
      "amount": null,
      "unit": "",
-     "name": "birkaç damla limon suyu, antep fıstığı"
+     "name": "birkaç damla limon suyu, Antep fıstığı"
     }
    ],
    "steps": [
@@ -1787,7 +1787,7 @@
    ],
    "tip": "Şerbeti azar azar dökün ki kek eşit emsin.",
    "image": "img/tarifler/revani.jpg",
-   "imageAlt": "Tabakta hindistan cevizi serpilmiş bir dilim revani",
+   "imageAlt": "Tabakta Hindistan cevizi serpilmiş bir dilim revani",
    "imageCredit": {
     "author": "E4024",
     "license": "CC BY-SA 4.0",

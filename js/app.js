@@ -34,13 +34,13 @@
     return element;
   }
 
-  // img/icons.svg içindeki bir sembolü kullanan SVG ikon oluşturur.
+  // Sayfaya gömülü ikon sembollerinden (<symbol id="...">) birini kullanan SVG ikon oluşturur.
   function createIcon(name, extraClass = '') {
     const svg = document.createElementNS(SVG_NS, 'svg');
     svg.setAttribute('class', ('icon ' + extraClass).trim());
     svg.setAttribute('aria-hidden', 'true');
     const use = document.createElementNS(SVG_NS, 'use');
-    use.setAttribute('href', 'img/icons.svg#' + name);
+    use.setAttribute('href', '#' + name);
     svg.append(use);
     return svg;
   }
@@ -341,7 +341,7 @@
       type: 'error',
       headingTag,
       title: 'Tarifler yüklenemedi',
-      message: 'data.json dosyasına ulaşılamadı. İnternet bağlantınızı kontrol edip tekrar deneyin; siteyi bilgisayarınızda açıyorsanız bir yerel sunucu (ör. Live Server) kullanın.',
+      message: 'Tarif verisi (data.json) yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin; siteyi bilgisayarınızda açıyorsanız bir yerel sunucu (ör. Live Server) kullanın.',
       action: { text: 'Tekrar dene', handler: retry }
     });
   }

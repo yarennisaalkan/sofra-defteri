@@ -69,8 +69,8 @@
   --speed: .25s;
 }
 
-/* Koyu tema: <html class="dark"> olduğunda değişkenler değişir */
-.dark {
+/* Koyu tema: <html class="dark"> olduğunda değişkenler değişir (yalnızca ekranda; çıktı her zaman açık renkli) */
+@media screen { .dark {
   --color-bg: #22151c;
   --color-dot: #34222b;
   --color-surface: #2f1e27;
@@ -92,7 +92,7 @@
   --pastel-sky: #22384c;
   --shadow-sm: 0 2px 10px rgba(0, 0, 0, .3);
   --shadow: 0 14px 34px rgba(0, 0, 0, .45);
-}
+} }
 
 /* 2. TEMEL KURALLAR -------------------------------------------------------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -214,7 +214,7 @@ a:hover { color: var(--color-primary-dark); }
 }
 .skip-link:focus { top: 1rem; color: var(--color-on-primary); }
 
-/* SVG ikonlar (img/icons.svg sembolleri) çizgi olarak çizilir */
+/* SVG ikonlar (sayfa sonundaki gömülü semboller) çizgi olarak çizilir */
 .icon { width: 1.15em; height: 1.15em; flex-shrink: 0; vertical-align: -.2em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* 4. ÜST BÖLÜM VE MENÜ ----------------------------------------------------- */
@@ -237,33 +237,33 @@ a:hover { color: var(--color-primary-dark); }
 .header-inner {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: .75rem;
   min-height: var(--header-height);
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: .6rem;
+  gap: .5rem;
   margin-right: auto;
   color: var(--color-text);
   text-decoration: none;
   font-family: var(--font-heading);
-  font-size: 1.3rem;
+  font-size: clamp(1rem, .5rem + 2.5vw, 1.3rem); /* 320px'lik telefonda ikonlarla çakışmasın */
   font-weight: 800;
   white-space: nowrap;
 }
 .brand:hover { color: var(--color-text); }
-.brand img { width: 40px; height: 40px; transition: transform var(--speed); }
+.brand img { width: clamp(32px, 10vw, 40px); height: auto; transition: transform var(--speed); }
 .brand:hover img { transform: rotate(-8deg) scale(1.05); }
 
-.header-actions { display: flex; align-items: center; gap: .35rem; }
+.header-actions { display: flex; align-items: center; gap: .25rem; }
 
 .icon-button {
   display: inline-grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
+  width: 40px;
+  height: 40px;
   padding: 0;
   border: 2px solid transparent;
   border-radius: 50%;
@@ -741,7 +741,7 @@ select.input {
   font-weight: 800;
   text-decoration: none;
 }
-.dark .category-label { color: color-mix(in srgb, var(--cat-color, var(--color-primary)) 60%, #fff); }
+@media screen { .dark .category-label { color: color-mix(in srgb, var(--cat-color, var(--color-primary)) 60%, #fff); } }
 
 .meta-list {
   display: flex;
