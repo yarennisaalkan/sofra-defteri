@@ -16,7 +16,8 @@
   const filterToggle = document.getElementById('filter-toggle');
   const pageTitle = document.getElementById('listing-title');
 
-  const TIME_LABELS = { 30: '30 dk ve altı', 60: '1 saat ve altı', 61: '1 saatten uzun' };
+  const TIME_LABELS = { 30: '30 dakika ve altı', 60: '1 saat ve altı', 61: '1 saatten uzun' };
+  const SORT_VALUES = ['default', 'name', 'time-asc', 'time-desc'];
 
   // Sayfanın o anki filtre durumu
   const state = { query: '', category: '', time: '', difficulties: [], sort: 'default' };
@@ -31,7 +32,7 @@
     state.category = params.get('kategori') || '';
     state.time = ['30', '60', '61'].includes(params.get('sure')) ? params.get('sure') : '';
     state.difficulties = (params.get('zorluk') || '').split(',').filter((level) => ['Kolay', 'Orta', 'Zor'].includes(level));
-    state.sort = params.get('sirala') || 'default';
+    state.sort = SORT_VALUES.includes(params.get('sirala')) ? params.get('sirala') : 'default';
   }
 
   function writeStateToUrl() {

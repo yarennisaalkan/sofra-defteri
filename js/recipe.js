@@ -10,6 +10,8 @@
   const WIKI_API = 'https://tr.wikipedia.org/api/rest_v1/page/summary/';
   const MIN_SERVINGS = 1;
   const MAX_SERVINGS = 20;
+  // Bu birimlerdeki malzemeler bölünemez: "¼ diş sarımsak" yerine en az "½ diş" yazılır
+  const COUNTABLE_UNITS = ['adet', 'diş', 'dal', 'dilim', 'paket', 'demet'];
 
   const statusBox = document.getElementById('recipe-status');
   const article = document.getElementById('recipe');
@@ -43,7 +45,9 @@
 
       const text = SD.createElement('span');
       if (ingredient.amount !== null) {
-        const amount = SD.formatAmount(ingredient.amount * ratio);
+        let value = ingredient.amount * ratio;
+        if (COUNTABLE_UNITS.includes(ingredient.unit)) value = Math.max(0.5, Math.round(value * 2) / 2);
+        const amount = SD.formatAmount(value);
         text.append(SD.createElement('span', { className: 'amount', text: (amount + ' ' + ingredient.unit).trim() }), document.createTextNode(' '));
       }
       text.append(document.createTextNode(ingredient.name));
@@ -67,17 +71,16 @@
 
   function renderSteps() {
     const items = recipe.steps.map((step) => {
-      const item = SD.createElement('li', { text: step, attributes: { tabindex: '0', role: 'button', 'aria-pressed': 'false' } });
-      const toggleDone = () => {
+      // Adım metni bir düğmedir; fareyle, dokunarak ya da klavyeyle (Enter / Boşluk) işaretlenir
+      const button = SD.createElement('button', {
+        className: 'step-button',
+        text: step,
+        attributes: { type: 'button', 'aria-pressed': 'false' }
+      });
+      const item = SD.createElement('li', {}, [button]);
+      button.addEventListener('click', () => {
         const done = item.classList.toggle('is-done');
-        item.setAttribute('aria-pressed', String(done));
-      };
-      item.addEventListener('click', toggleDone);
-      item.addEventListener('keydown', (event) => {
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault();
-          toggleDone();
-        }
+        button.setAttribute('aria-pressed', String(done));
       });
       return item;
     });

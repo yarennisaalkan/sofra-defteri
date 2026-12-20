@@ -180,6 +180,7 @@
   Object.keys(fields).forEach((name) => {
     const input = getInput(name);
     input.addEventListener('blur', () => {
+      if (input.type === 'checkbox') return; // onay kutusu "change" olayında doğrulanır
       if (input.value.trim() !== '' || input.closest('.field').classList.contains('has-error')) validateField(name);
     });
   });

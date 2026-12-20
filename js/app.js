@@ -219,7 +219,12 @@
       button.classList.add('is-popping');
       showToast(added ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı');
     });
-    document.addEventListener('favorites:change', refresh);
+    // Filtre değişip kart ekrandan kalkınca dinleyici de kaldırılır
+    function onFavoritesChange() {
+      if (button.isConnected) refresh();
+      else document.removeEventListener('favorites:change', onFavoritesChange);
+    }
+    document.addEventListener('favorites:change', onFavoritesChange);
     refresh();
     return button;
   }
@@ -319,7 +324,7 @@
     renderStatus(container, {
       type: 'error',
       title: 'Tarifler yüklenemedi',
-      message: 'data.json dosyasına ulaşılamadı. Sayfayı bir sunucu üzerinden (ör. Live Server) açtığınızdan emin olun.',
+      message: 'data.json dosyasına ulaşılamadı. İnternet bağlantınızı kontrol edip tekrar deneyin; siteyi bilgisayarınızda açıyorsanız bir yerel sunucu (ör. Live Server) kullanın.',
       action: { text: 'Tekrar dene', handler: retry }
     });
   }

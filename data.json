@@ -711,6 +711,11 @@
      "name": "tereyağı"
     },
     {
+     "amount": 2,
+     "unit": "su bardağı",
+     "name": "sıcak su"
+    },
+    {
      "amount": null,
      "unit": "",
      "name": "tuz, karabiber, kekik"
@@ -719,7 +724,7 @@
    "steps": [
     "Eti tereyağında suyunu salıp çekene kadar kavurun.",
     "Soğanı ekleyip pembeleşene kadar pişirin, salçayı ekleyin.",
-    "Sıcak su ekleyip kapağı kapalı 1 saat pişirin.",
+    "Sıcak suyu ekleyip kapağı kapalı 1 saat pişirin.",
     "Küp havuç ve patatesi ekleyip 20 dakika daha pişirin.",
     "Kekik ve karabiberle tatlandırıp pilavla servis edin."
    ],
@@ -777,6 +782,11 @@
      "amount": 1,
      "unit": "yemek kaşığı",
      "name": "domates salçası"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "sıcak su"
     },
     {
      "amount": null,
@@ -1571,7 +1581,7 @@
     "Kısık ateşte iki yüzü de kızarana kadar pişirin.",
     "Sıcak künefeye soğuk şerbeti dökün, fıstıkla süsleyip hemen servis edin."
    ],
-   "tip": "Peyniri bir gece suda bekletmek tuzunu alır ve daha iyi uzamasını sağlar.",
+   "tip": "Künefeyi kısık ateşte sabırla pişirin; yüksek ateşte kadayıf yanar, peynir ise erimeden kalır.",
    "image": "img/tarifler/kunefe.jpg",
    "imageAlt": "Tepsi içinde fıstıklı künefe",
    "imageCredit": {
@@ -2304,6 +2314,16 @@
      "amount": 0.5,
      "unit": "demet",
      "name": "dereotu"
+    },
+    {
+     "amount": 1,
+     "unit": "su bardağı",
+     "name": "yoğurt (servis için)"
+    },
+    {
+     "amount": 1,
+     "unit": "diş",
+     "name": "sarımsak"
     },
     {
      "amount": null,
