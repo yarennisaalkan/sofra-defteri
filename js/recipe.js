@@ -230,7 +230,7 @@
     try {
       data = await SD.loadData();
     } catch (error) {
-      SD.renderDataError(statusBox, init);
+      SD.renderDataError(statusBox, init, 'h1'); // tarif açılmadığı için sayfanın tek başlığı
       return;
     }
 
@@ -240,6 +240,7 @@
       document.title = 'Tarif bulunamadı | Sofra Defteri';
       SD.renderStatus(statusBox, {
         type: 'error',
+        headingTag: 'h1',
         title: 'Tarif bulunamadı',
         message: 'Aradığınız tarif kaldırılmış ya da bağlantı hatalı olabilir.',
         action: { text: 'Tüm tariflere göz at', href: 'tarifler.html' }

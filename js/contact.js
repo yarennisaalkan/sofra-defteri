@@ -97,8 +97,9 @@
 
   /* ----- Karakter sayacı ----- */
 
+  // Doğrulamayla aynı sayıyı göstermek için baştaki ve sondaki boşluklar sayılmaz
   function updateCounter() {
-    const length = messageInput.value.length;
+    const length = messageInput.value.trim().length;
     charCounter.textContent = length + ' / ' + MESSAGE_MAX;
     charCounter.classList.toggle('is-limit', length > MESSAGE_MAX - 40);
   }

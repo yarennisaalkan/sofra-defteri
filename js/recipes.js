@@ -15,6 +15,8 @@
   const filterPanel = document.getElementById('filters');
   const filterToggle = document.getElementById('filter-toggle');
   const pageTitle = document.getElementById('listing-title');
+  const pageDescription = document.getElementById('listing-desc');
+  const DEFAULT_DESCRIPTION = pageDescription.textContent;
 
   const TIME_LABELS = { 30: '30 dakika ve altı', 60: '1 saat ve altı', 61: '1 saatten uzun' };
   const SORT_VALUES = ['default', 'name', 'time-asc', 'time-desc'];
@@ -121,6 +123,7 @@
     const category = SD.findCategoryBySlug(data, state.category);
 
     pageTitle.textContent = category ? category.name : 'Tüm Tarifler';
+    pageDescription.textContent = category ? category.description + '.' : DEFAULT_DESCRIPTION;
     document.title = (category ? category.name : 'Tüm Tarifler') + ' | Sofra Defteri';
     resultCount.textContent = results.length === data.recipes.length
       ? results.length + ' tarifin tamamı gösteriliyor'

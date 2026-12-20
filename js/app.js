@@ -67,7 +67,10 @@
   // Veriyi bir kez indirir, sonraki çağrılarda aynı sonucu döndürür.
   function loadData() {
     if (!dataPromise) {
-      dataPromise = fetchData().catch((error) => {
+      dataPromise = fetchData().then((data) => {
+        removeUnknownIds(data);
+        return data;
+      }).catch((error) => {
         dataPromise = null; // "Tekrar dene" düğmesi yeniden indirebilsin
         throw error;
       });
@@ -104,7 +107,7 @@
     if (minutes < 60) return minutes + ' dk';
     const hours = Math.floor(minutes / 60);
     const rest = minutes % 60;
-    return rest ? hours + ' sa ' + rest + ' dk' : hours + ' saat';
+    return rest ? hours + ' saat ' + rest + ' dk' : hours + ' saat';
   }
 
   // 0.5 → "½", 1.25 → "1 ¼", 250 → "250" gibi okunaklı miktar yazar.
@@ -181,6 +184,18 @@
     const recent = getRecentIds().filter((recentId) => recentId !== id);
     recent.unshift(id);
     writeList(STORAGE_KEYS.recent, recent.slice(0, RECENT_LIMIT));
+  }
+
+  // Veride artık bulunmayan tarifleri favorilerden ve son bakılanlardan temizler
+  // (yoksa menüdeki sayı, sayfada görünen tarif sayısından fazla olurdu).
+  function removeUnknownIds(data) {
+    const known = (id) => data.recipes.some((recipe) => recipe.id === id);
+    [STORAGE_KEYS.favorites, STORAGE_KEYS.recent].forEach((key) => {
+      const list = readList(key);
+      const cleaned = list.filter(known);
+      if (cleaned.length !== list.length) writeList(key, cleaned);
+    });
+    updateFavoriteBadges();
   }
 
   // Menüdeki "Favorilerim" yanındaki sayıyı günceller.
@@ -299,12 +314,13 @@
   }
 
   // type: "error" veya "empty". action: { text, handler } ya da { text, href }
-  function renderStatus(container, { type = 'empty', title, message, action }) {
+  // headingTag: başlığın etiketi; sayfanın tek başlığıysa "h1" verilir
+  function renderStatus(container, { type = 'empty', title, message, action, headingTag = 'p' }) {
     const box = createElement('div', {
       className: 'status' + (type === 'error' ? ' status--error' : ''),
       attributes: { role: type === 'error' ? 'alert' : 'status' }
     });
-    if (title) box.append(createElement('p', { className: 'status-title', text: title }));
+    if (title) box.append(createElement(headingTag, { className: 'status-title', text: title }));
     if (message) box.append(createElement('p', { text: message }));
     if (action) {
       let control;
@@ -320,9 +336,10 @@
     container.replaceChildren(box);
   }
 
-  function renderDataError(container, retry) {
+  function renderDataError(container, retry, headingTag) {
     renderStatus(container, {
       type: 'error',
+      headingTag,
       title: 'Tarifler yüklenemedi',
       message: 'data.json dosyasına ulaşılamadı. İnternet bağlantınızı kontrol edip tekrar deneyin; siteyi bilgisayarınızda açıyorsanız bir yerel sunucu (ör. Live Server) kullanın.',
       action: { text: 'Tekrar dene', handler: retry }
@@ -424,7 +441,7 @@
     loadData, findRecipe, findCategoryByName, findCategoryBySlug, normalizeText,
     formatTime, formatAmount,
     getFavoriteIds, isFavorite, toggleFavorite, clearFavorites, getRecentIds, addRecent,
-    createRecipeCard, createMetaList, renderCards, renderSkeletons, renderLoading, renderStatus, renderDataError,
+    createMetaList, renderCards, renderSkeletons, renderLoading, renderStatus, renderDataError,
     showToast
   };
 })();

@@ -9,7 +9,7 @@
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/theme.js"></script>
 </head>
@@ -51,7 +51,7 @@
           <ol><li><a href="index.html">Ana Sayfa</a></li><li aria-current="page">Tarifler</li></ol>
         </nav>
         <h1 id="listing-title">Tüm Tarifler</h1>
-        <p>Ada ya da malzemeye göre arayın; kategori, süre ve zorluğa göre süzün.</p>
+        <p id="listing-desc">Ada ya da malzemeye göre arayın; kategori, süre ve zorluğa göre süzün.</p>
       </div>
     </header>
 
@@ -100,7 +100,8 @@
         </form>
       </aside>
 
-      <section aria-labelledby="listing-title">
+      <section aria-labelledby="results-title">
+        <h2 class="visually-hidden" id="results-title">Tarif listesi</h2>
         <div class="result-bar">
           <p class="result-count" id="result-count" aria-live="polite">Tarifler yükleniyor…</p>
           <div class="active-filters" id="active-filters"></div>
