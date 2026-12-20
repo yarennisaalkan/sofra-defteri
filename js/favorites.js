@@ -19,8 +19,8 @@
     if (favorites.length === 0) {
       summary.textContent = '';
       SD.renderStatus(grid, {
-        title: 'Henüz favori tarifin yok',
-        message: 'Beğendiğin tariflerin fotoğrafındaki kalp simgesine dokun, burada listelensin.',
+        title: 'Henüz favori tarifiniz yok',
+        message: 'Beğendiğiniz tariflerin fotoğrafındaki kalp simgesine dokunun, burada listelensin.',
         action: { text: 'Tariflere göz at', href: 'tarifler.html' }
       });
       return;
