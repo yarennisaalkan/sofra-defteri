@@ -24,11 +24,14 @@
   function renderCategories(data) {
     const tiles = data.categories.map((category) => {
       const count = data.recipes.filter((recipe) => recipe.category === category.name).length;
+      // Kapak fotoğrafı hangi tarife aitse onun açıklaması alt metni olur
+      const coverRecipe = data.recipes.find((recipe) => recipe.image === category.cover);
+      const coverAlt = coverRecipe ? coverRecipe.imageAlt : category.name + ' kategorisinden bir yemek';
       return SD.createElement('a', {
         className: 'category-card',
         attributes: { href: 'tarifler.html?kategori=' + category.slug }
       }, [
-        SD.createElement('img', { attributes: { src: category.cover, alt: '', loading: 'lazy', width: '400', height: '533' } }),
+        SD.createElement('img', { attributes: { src: category.cover, alt: coverAlt, loading: 'lazy', width: '400', height: '533' } }),
         SD.createElement('span', { className: 'category-card-body' }, [
           SD.createElement('strong', { text: category.name }),
           SD.createElement('span', { text: count + ' tarif' })
