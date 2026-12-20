@@ -195,9 +195,10 @@
     // "Filtreleri temizle" düğmesi (type="reset")
     filterForm.addEventListener('reset', (event) => {
       event.preventDefault();
-      const query = state.query;
-      resetAll();
-      state.query = query; // aramayı korur, yalnızca filtreleri temizler
+      // Yalnızca filtreleri temizler; arama kelimesi ve sıralama korunur
+      state.category = '';
+      state.time = '';
+      state.difficulties = [];
       syncFormWithState();
       update();
     });

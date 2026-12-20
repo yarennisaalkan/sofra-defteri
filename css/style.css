@@ -344,7 +344,6 @@ a:hover { color: var(--color-primary-dark); }
   font-weight: 800;
   vertical-align: 1px;
 }
-.fav-count[hidden] { display: none; }
 
 /* 5. DÜĞMELER VE FORM ÖĞELERİ --------------------------------------------- */
 /* Düğmeler: alttaki koyu gölgeyle "basılabilir" görünüm */
@@ -800,7 +799,7 @@ select.input {
   color: var(--color-text-soft);
 }
 .breadcrumb li + li::before { content: "›"; margin-right: .3rem; color: var(--color-primary-text); }
-.breadcrumb a { color: var(--color-text-soft); text-decoration: none; }
+.breadcrumb a { display: inline-block; padding-block: .2rem; color: var(--color-text-soft); text-decoration: none; } /* dokunma hedefi en az 24px */
 .breadcrumb a:hover { color: var(--color-primary-text); text-decoration: underline; }
 
 .listing { display: grid; gap: 1rem; padding-block: 2rem 3rem; }
@@ -1172,7 +1171,8 @@ textarea.input { resize: vertical; min-height: 140px; }
 .footer-brand { display: flex; align-items: center; gap: .6rem; margin-bottom: .75rem; font-family: var(--font-heading); font-size: 1.4rem; font-weight: 800; color: #fff; }
 .footer-brand img { width: 36px; height: 36px; }
 .site-footer h2 { font-family: var(--font-hand); font-size: 1.6rem; font-weight: 700; color: #ffd86b; margin-bottom: .4rem; }
-.footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .2rem; }
+.footer-links a { display: inline-block; padding-block: .2rem; } /* dokunma hedefi en az 24px */
 
 .footer-bottom {
   display: flex;

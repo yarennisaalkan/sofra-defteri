@@ -74,7 +74,11 @@
     if (recentRecipes.length) SD.renderCards(recentGrid, recentRecipes, data);
   }
 
+  // Veri gelmezse içi boş kalacak bölümler (günün tarifi, tatlılar, hızlı tarifler)
+  const dataSections = [dailyBox, dessertGrid, quickGrid].map((element) => element.closest('section'));
+
   async function init() {
+    dataSections.forEach((section) => { section.hidden = false; });
     [dessertGrid, quickGrid].forEach((grid) => SD.renderSkeletons(grid, 4));
     SD.renderSkeletons(categoryGrid, 6);
 
@@ -97,11 +101,8 @@
       [categoryGrid, dessertGrid, quickGrid].forEach((grid) => grid.removeAttribute('aria-busy'));
     } catch (error) {
       SD.renderDataError(categoryGrid, init);
-      [dessertGrid, quickGrid].forEach((grid) => {
-        grid.replaceChildren();
-        grid.removeAttribute('aria-busy');
-      });
-      dailyBox.replaceChildren();
+      [dessertGrid, quickGrid].forEach((grid) => grid.removeAttribute('aria-busy'));
+      dataSections.forEach((section) => { section.hidden = true; }); // hata mesajı kategorilerde gösterilir
     }
   }
 

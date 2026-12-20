@@ -205,7 +205,7 @@
     clearFieldStates();
     updateCounter();
     draftNote.textContent = 'Yazdıklarınız taslak olarak otomatik kaydedilir.';
-    successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    successBox.scrollIntoView({ behavior: SD.scrollBehavior(), block: 'nearest' });
   });
 
   async function init() {

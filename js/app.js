@@ -16,6 +16,8 @@
     theme: 'sd-theme'
   };
   const RECENT_LIMIT = 4;
+  // "Hareketi azalt" ayarı açıksa sayfa kaydırmaları animasyonsuz yapılır
+  const scrollBehavior = () => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
   /* ---------------------------------------------------------------------
@@ -219,8 +221,8 @@
 
     function refresh() {
       const active = isFavorite(recipe.id);
+      // Durum etiketten anlaşılır ("... favorilerden çıkar"), bu yüzden aria-pressed kullanılmaz
       button.classList.toggle('is-active', active);
-      button.setAttribute('aria-pressed', String(active));
       button.setAttribute('aria-label', active
         ? recipe.name + ' favorilerden çıkar'
         : recipe.name + ' favorilere ekle');
@@ -351,12 +353,14 @@
      --------------------------------------------------------------------- */
 
   let toastTimer = null;
+  // Ekran okuyucuların ilk bildirimi de okuması için kutu sayfa açılırken (boş olarak) eklenir
+  function createToast() {
+    if (document.getElementById('toast')) return;
+    document.body.append(createElement('div', { className: 'toast', attributes: { id: 'toast', role: 'status', 'aria-live': 'polite' } }));
+  }
+
   function showToast(message) {
-    let toast = document.getElementById('toast');
-    if (!toast) {
-      toast = createElement('div', { className: 'toast', attributes: { id: 'toast', role: 'status', 'aria-live': 'polite' } });
-      document.body.append(toast);
-    }
+    const toast = document.getElementById('toast');
     toast.textContent = message;
     toast.classList.add('is-visible');
     clearTimeout(toastTimer);
@@ -399,7 +403,6 @@
 
     function refresh() {
       const dark = root.classList.contains('dark');
-      button.setAttribute('aria-pressed', String(dark));
       button.setAttribute('aria-label', dark ? 'Açık temaya geç' : 'Koyu temaya geç');
     }
 
@@ -417,13 +420,14 @@
     window.addEventListener('scroll', () => {
       button.classList.toggle('is-visible', window.scrollY > 600);
     }, { passive: true });
-    button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: scrollBehavior() }));
   }
 
   function initCommon() {
     initMobileMenu();
     initThemeToggle();
     initBackToTop();
+    createToast();
     updateFavoriteBadges();
     document.addEventListener('favorites:change', updateFavoriteBadges);
     // Başka sekmede favori değişirse bu sekmeyi de güncelle
@@ -442,6 +446,6 @@
     formatTime, formatAmount,
     getFavoriteIds, isFavorite, toggleFavorite, clearFavorites, getRecentIds, addRecent,
     createMetaList, renderCards, renderSkeletons, renderLoading, renderStatus, renderDataError,
-    showToast
+    showToast, scrollBehavior
   };
 })();

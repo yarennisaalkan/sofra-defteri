@@ -58,8 +58,12 @@
     });
     ingredientList.replaceChildren(...items);
     servingsOutput.textContent = servings + ' kişilik';
+    const focused = document.activeElement;
     minusButton.disabled = servings <= MIN_SERVINGS;
     plusButton.disabled = servings >= MAX_SERVINGS;
+    // Klavyeyle sınıra gelinince odak, devre dışı kalan düğmeyle birlikte kaybolmasın
+    if (focused === minusButton && minusButton.disabled) plusButton.focus();
+    if (focused === plusButton && plusButton.disabled) minusButton.focus();
   }
 
   function changeServings(difference) {
@@ -93,7 +97,6 @@
     const active = SD.isFavorite(recipe.id);
     favButton.classList.toggle('is-active', active);
     favButton.classList.toggle('btn--ghost', active);
-    favButton.setAttribute('aria-pressed', String(active));
     favButton.querySelector('span').textContent = active ? 'Favorilerde' : 'Favorilere ekle';
   }
 
