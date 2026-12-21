@@ -11,7 +11,7 @@
 
 Sofra Defteri, Türk mutfağının sevilen 35 tarifini (çorbalar, ana yemekler, zeytinyağlılar, hamur işleri, tatlılar ve kahvaltılıklar) ölçüleri, püf noktaları ve gerçek fotoğraflarıyla sunan bir tarif sitesidir. Kullanıcı tarifleri ada ya da malzemeye göre arayabilir, kategori / süre / zorluğa göre süzebilir, porsiyon sayısını değiştirerek malzeme ölçülerini yeniden hesaplatabilir ve beğendiği tarifleri favorilerine kaydedebilir.
 
-Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS ve JavaScript ile yazılmıştır. Dışarıdan yalnızca Google Fonts (başlıklarda Baloo 2, metinlerde Nunito, el yazısı notlarda Caveat) kullanılmıştır; ikonlar elle çizilmiş SVG sembolleridir ve site dosyadan açıldığında da görünmeleri için her sayfanın sonuna gömülüdür.
+Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS ve JavaScript ile yazılmıştır. Dışarıdan yalnızca Google Fonts (başlıklarda Baloo 2, metinlerde Nunito, el yazısı notlarda Caveat) kullanılmıştır; ikonlar hazır bir ikon kütüphanesi kullanılmadan SVG sembolleri olarak çizilmiştir ve site dosyadan açıldığında da görünmeleri için her sayfanın sonuna gömülüdür.
 
 ## Sayfalar
 
@@ -42,13 +42,13 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 |---|---|
 | Tek harici stil dosyası | `css/style.css` (bütün sayfalarda tek `<link>`) |
 | CSS değişkenleri | 24 (`:root`: renkler, pastel tonlar, kategori renkleri, yazı tipleri), 73 (`.dark` koyu tema değişkenleri) |
-| Flexbox | 237 (`.header-inner`), 491 (`.hero-search`), 745 (`.meta-list`), ayrıca düğmeler, filtre etiketleri |
-| CSS Grid | 523 (`.hero-collage`, `grid-row: span 2`), 589 (`.category-grid`), 683 (`.card-grid`), 805 (`.listing`), 902 (`.recipe-facts`) |
-| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1242 (600px, tablet), 1257 (960px, masaüstü), 1305 (1200px, geniş ekran) |
-| Mobilde açılıp kapanan menü | 294 (`.main-nav` gizli), 307 (`.main-nav.is-open`), masaüstünde 1257. satırdan sonra her zaman görünür; JS: js/app.js:387 |
-| transition / animation | 111, 367 (transition); 1214–1217 (`@keyframes` spin, shimmer, fade-up, pop) |
-| :hover ve :focus | 134 (`:focus-visible`), 329, 369, 406 (`.input:focus`), 701 (`.recipe-card:hover`, `:focus-within`) |
-| Ek | Yazı renkleri açık ve koyu temada WCAG AA kontrast oranını (en az 4,5:1) sağlar (`--color-primary-text`, `--color-on-primary`); `prefers-reduced-motion` desteği, yazdırma stili (`@media print`), `[hidden]` kuralı (117); süslemeler sözde öğelerle (`::before`) yapıldı: fotoğraf bantları 548, defter spirali 949, tırtıklı alt bilgi kenarı 1157 |
+| Flexbox | 238 (`.header-inner`), 492 (`.hero-search`), 746 (`.meta-list`), ayrıca düğmeler, filtre etiketleri |
+| CSS Grid | 524 (`.hero-collage`, `grid-row: span 2`), 590 (`.category-grid`), 684 (`.card-grid`), 806 (`.listing`), 903 (`.recipe-facts`) |
+| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1243 (600px, tablet), 1258 (960px, masaüstü), 1306 (1200px, geniş ekran) |
+| Mobilde açılıp kapanan menü | 295 (`.main-nav` gizli), 308 (`.main-nav.is-open`), masaüstünde 1258. satırdan sonra her zaman görünür; JS: js/app.js:387 |
+| transition / animation | 111, 368 (transition); 1215–1218 (`@keyframes` spin, shimmer, fade-up, pop) |
+| :hover ve :focus | 135 (`:focus-visible`), 330, 370, 407 (`.input:focus`), 702 (`.recipe-card:hover`, `:focus-within`) |
+| Ek | Yazı renkleri açık ve koyu temada WCAG AA kontrast oranını (en az 4,5:1) sağlar (`--color-primary-text`, `--color-on-primary`); `prefers-reduced-motion` desteği, yazdırma stili (`@media print`), `[hidden]` kuralı (117); süslemeler sözde öğelerle (`::before`) yapıldı: fotoğraf bantları 549, defter spirali 950, tırtıklı alt bilgi kenarı 1158 |
 
 ### JavaScript: DOM ve olaylar
 

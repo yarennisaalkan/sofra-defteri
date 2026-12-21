@@ -241,6 +241,7 @@
     recipe = SD.findRecipe(data, id);
     if (!recipe) {
       document.title = 'Tarif bulunamadı | Sofra Defteri';
+      article.remove(); // boş tarif şablonu gerekmez; sayfanın tek başlığı hata başlığı olur
       SD.renderStatus(statusBox, {
         type: 'error',
         headingTag: 'h1',
