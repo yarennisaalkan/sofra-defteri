@@ -424,6 +424,14 @@
       try { localStorage.setItem(STORAGE_KEYS.theme, dark ? 'dark' : 'light'); } catch (error) { /* yoksay */ }
       refresh();
     });
+    // Geri tuşuyla önbellekten dönülen sayfada başka sayfada seçilen temayı uygula
+    window.addEventListener('pageshow', (event) => {
+      if (!event.persisted) return;
+      let saved = null;
+      try { saved = localStorage.getItem(STORAGE_KEYS.theme); } catch (error) { /* yoksay */ }
+      if (saved) root.classList.toggle('dark', saved === 'dark');
+      refresh();
+    });
     refresh();
   }
 
@@ -446,6 +454,10 @@
     // Başka sekmede favori değişirse bu sekmeyi de güncelle
     window.addEventListener('storage', (event) => {
       if (event.key === STORAGE_KEYS.favorites) document.dispatchEvent(new CustomEvent('favorites:change'));
+    });
+    // Geri tuşuyla önbellekten (bfcache) dönülen sayfada favoriler eski kalmasın
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) document.dispatchEvent(new CustomEvent('favorites:change'));
     });
     const year = document.getElementById('current-year');
     if (year) year.textContent = new Date().getFullYear();

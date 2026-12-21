@@ -228,17 +228,20 @@
   }
 
   async function init() {
+    statusBox.classList.add('is-loading');
     SD.renderLoading(statusBox, 'Tarif yükleniyor…');
     let data;
     try {
       data = await SD.loadData();
     } catch (error) {
+      statusBox.classList.remove('is-loading');
       SD.renderDataError(statusBox, init, 'h1'); // tarif açılmadığı için sayfanın tek başlığı
       return;
     }
 
     const id = new URLSearchParams(window.location.search).get('id');
     recipe = SD.findRecipe(data, id);
+    statusBox.classList.remove('is-loading');
     if (!recipe) {
       document.title = 'Tarif bulunamadı | Sofra Defteri';
       article.remove(); // boş tarif şablonu gerekmez; sayfanın tek başlığı hata başlığı olur

@@ -77,6 +77,8 @@
   // Veri gelmezse içi boş kalacak bölümler (günün tarifi, tatlılar, hızlı tarifler)
   const dataSections = [dailyBox, dessertGrid, quickGrid].map((element) => element.closest('section'));
 
+  let loadedData = null;
+
   async function init() {
     dataSections.forEach((section) => { section.hidden = false; });
     [dessertGrid, quickGrid].forEach((grid) => SD.renderSkeletons(grid, 4));
@@ -84,6 +86,7 @@
 
     try {
       const data = await SD.loadData();
+      loadedData = data;
       renderStats(data);
       renderCategories(data);
       renderDailyRecipe(data);
@@ -105,6 +108,11 @@
       dataSections.forEach((section) => { section.hidden = true; }); // hata mesajı kategorilerde gösterilir
     }
   }
+
+  // Geri tuşuyla dönüldüğünde az önce bakılan tarif "Son baktığınız tarifler"de görünsün
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted && loadedData) renderRecent(loadedData);
+  });
 
   init();
 })();
