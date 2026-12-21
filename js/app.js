@@ -15,6 +15,7 @@
     recent: 'sd-recent',
     theme: 'sd-theme'
   };
+  const LIVE_SITE_URL = 'https://yarennisaalkan.github.io/sofra-defteri/';
   const RECENT_LIMIT = 4;
   // "Hareketi azalt" ayarı açıksa sayfa kaydırmaları animasyonsuz yapılır
   const scrollBehavior = () => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
@@ -339,6 +340,18 @@
   }
 
   function renderDataError(container, retry, headingTag) {
+    // Dosyaya çift tıklanarak açıldıysa (file://) tarayıcı data.json'u okutmaz; tekrar denemek işe yaramaz
+    if (location.protocol === 'file:') {
+      const pageName = location.pathname.split('/').pop() || 'index.html';
+      renderStatus(container, {
+        type: 'error',
+        headingTag,
+        title: 'Site dosyadan açıldı',
+        message: 'Tarayıcılar, bilgisayardan açılan sayfalarda data.json dosyasının fetch ile okunmasına güvenlik nedeniyle izin vermez. Sitenin yayındaki adresini açın ya da proje klasörünü bir yerel sunucuyla (ör. VS Code Live Server) çalıştırın.',
+        action: { text: 'Bu sayfayı yayındaki sitede aç', href: LIVE_SITE_URL + pageName + location.search }
+      });
+      return;
+    }
     renderStatus(container, {
       type: 'error',
       headingTag,

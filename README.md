@@ -23,6 +23,88 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 | `favoriler.html` — Favorilerim | localStorage'da saklanan favori tarifler |
 | `iletisim.html` — İletişim | JavaScript ile doğrulanan iletişim / tarif önerisi formu, sık sorulan sorular |
 
+## Gereksinimlerin karşılandığı yerler
+
+### HTML
+
+| Gereksinim | Dosya ve satır |
+|---|---|
+| En az 3 ayrı sayfa | 5 sayfa: `index.html`, `tarifler.html`, `tarif.html`, `favoriler.html`, `iletisim.html` |
+| Ortak gezinme menüsü | Her sayfada aynı `<header>` ve `<nav>`: ör. `index.html`, 19–45. satırlar |
+| Anlamsal etiketler | `header` (index.html:19), `nav` (index.html:26), `main` (index.html:47), `section` (ana sayfadaki her bölüm), `article` (tarif.html:50, kartlar js/app.js:261), `aside` (tarifler.html:77, iletisim.html:115), `footer` (index.html:161), ayrıca `figure`, `figcaption`, `dl`, `fieldset`, `legend`, `details` |
+| meta viewport | Her sayfanın 5. satırı |
+| Doğrulama nitelikli form | iletisim.html:65 (`required minlength="3"`), :70 (`type="email" required`), :93 (`required minlength="20" maxlength="600"`), ayrıca `select required` ve onay kutusu `required` |
+| Görsellerde anlamlı alt metin | Her tarif fotoğrafının `data.json` içinde ayrı `imageAlt` açıklaması vardır (ör. "Bakır sahanda domatesli menemen"); JS'de js/app.js:261 `createRecipeCard`. Ana sayfadaki kategori fotoğrafları da ait oldukları tarifin açıklamasını alır (js/home.js:28); logoların alt metni "Sofra Defteri logosu: pembe zemin üzerinde buharı tüten bir çorba kâsesi"dir. Sitede alt metni boş olan görsel yoktur |
+
+### CSS (`css/style.css`)
+
+| Gereksinim | Satır |
+|---|---|
+| Tek harici stil dosyası | `css/style.css` (bütün sayfalarda tek `<link>`) |
+| CSS değişkenleri | 24 (`:root`: renkler, pastel tonlar, kategori renkleri, yazı tipleri), 73 (`.dark` koyu tema değişkenleri) |
+| Flexbox | 237 (`.header-inner`), 491 (`.hero-search`), 745 (`.meta-list`), ayrıca düğmeler, filtre etiketleri |
+| CSS Grid | 523 (`.hero-collage`, `grid-row: span 2`), 589 (`.category-grid`), 683 (`.card-grid`), 805 (`.listing`), 902 (`.recipe-facts`) |
+| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1242 (600px, tablet), 1257 (960px, masaüstü), 1305 (1200px, geniş ekran) |
+| Mobilde açılıp kapanan menü | 294 (`.main-nav` gizli), 307 (`.main-nav.is-open`), masaüstünde 1257. satırdan sonra her zaman görünür; JS: js/app.js:387 |
+| transition / animation | 111, 367 (transition); 1214–1217 (`@keyframes` spin, shimmer, fade-up, pop) |
+| :hover ve :focus | 134 (`:focus-visible`), 329, 369, 406 (`.input:focus`), 701 (`.recipe-card:hover`, `:focus-within`) |
+| Ek | Yazı renkleri açık ve koyu temada WCAG AA kontrast oranını (en az 4,5:1) sağlar (`--color-primary-text`, `--color-on-primary`); `prefers-reduced-motion` desteği, yazdırma stili (`@media print`), `[hidden]` kuralı (117); süslemeler sözde öğelerle (`::before`) yapıldı: fotoğraf bantları 548, defter spirali 949, tırtıklı alt bilgi kenarı 1157 |
+
+### JavaScript: DOM ve olaylar
+
+| Gereksinim | Dosya ve satır |
+|---|---|
+| Harici .js, satır içi olay yok | HTML'lerde hiç `onclick` / `onsubmit` vb. yoktur; tüm olaylar `addEventListener` ile bağlanır |
+| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:219), `input` (js/recipes.js:176, js/contact.js:165), `submit` (js/contact.js:189), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:183), `keydown` (js/app.js:404), `scroll` (js/app.js:433), `storage` (js/app.js:447) |
+| JSON verisinden createElement ile dinamik öğe | js/app.js:29 (`createElement` yardımcısı), :261 (`createRecipeCard`), :294 (`renderCards`); kategori kutuları, filtre seçenekleri, malzeme listesi, adımlar ve formdaki tarif listesi de JSON'dan üretilir |
+| Arama veya filtreleme | js/recipes.js:62 (`matchesSearch`: Türkçe karakterden bağımsız, çok kelimeli arama), :80 (`getFilteredRecipes`: kategori + süre + zorluk + sıralama) |
+| classList ile görünüm değiştirme | Koyu tema js/app.js:412; mobil menü js/app.js:387; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:86; favori kalbi js/app.js:226; form alanı hata durumu js/contact.js:72 |
+
+### JavaScript: veri
+
+| Gereksinim | Dosya ve satır |
+|---|---|
+| fetch ve async/await | js/app.js:62 (`data.json`), js/recipe.js:118 (Vikipedi API) |
+| Yükleniyor ve hata durumları | js/app.js:303 (iskelet kartlar), :312 (dönen simge), :321 (`renderStatus`: hata + "Tekrar dene"); tarif bulunamazsa ayrı hata ekranı |
+| localStorage | Favoriler js/app.js:141–179, son bakılan tarifler js/app.js:186, tema tercihi js/app.js:424, form taslağı js/contact.js:109–142 |
+
+### JavaScript: form
+
+| Gereksinim | Dosya ve satır |
+|---|---|
+| preventDefault ile doğrulama | js/contact.js:189–190 |
+| Hata mesajı ilgili alanın yanında | js/contact.js:72 (`showFieldState`), her alanın altındaki `<p class="field-error">` |
+| Başarılı gönderimde geri bildirim | js/contact.js:199–201 (yeşil `#form-success` kutusunda teşekkür mesajı), ardından form ve taslak temizlenir |
+
+### Güvenli kodlama
+
+- Projede **hiç `innerHTML` kullanılmamıştır.** Kullanıcı girdisi ve API'den gelen metin dahil bütün metinler `textContent` ile yazılır (js/app.js:29 `createElement`). Örneğin ad alanına `<img src=x onerror=alert(1)>` yazıldığında yalnızca düz metin olarak görünür.
+- Dışarıdan gelen bağlantılar (Vikipedi, Commons) yalnızca `https://` ile başlıyorsa kullanılır (`isSafeUrl`).
+- API anahtarı gerektiren servis kullanılmamıştır.
+
+### Kod yönetimi
+
+- `css/`, `js/`, `img/` klasörleri; her JS dosyası tek bir sayfadan ya da ortak işten sorumludur.
+- Proje GitHub deposuna, her biri tek bir işi anlatan commit'lerle birkaç gün içinde gönderildi (sayfalar, stil dosyası, veri ve fotoğraflar, ortak JS, arama/filtre, tarif sayfası, form, README); commit geçmişi depodaki **Commits** sayfasında görülebilir.
+- Fonksiyon ve değişken adları açıklayıcıdır (`getFilteredRecipes`, `changeServings`, `renderDataError` ...); dosyaların başında ve önemli bölümlerde Türkçe açıklamalar vardır.
+
+## Kullanılan veri kaynakları ve API
+
+1. **`data.json` (projenin kendi veri dosyası):** Tüm tarifler, `fetch` + `async/await` ile bu dosyadan okunur (`js/app.js`, `fetchData` fonksiyonu).
+2. **Vikipedi REST API'si** — `https://tr.wikipedia.org/api/rest_v1/page/summary/{başlık}`: Ücretsiz, herkese açık ve **anahtar gerektirmez**. Tarif sayfasındaki "Bu yemek hakkında" kutusu bu API'den canlı olarak doldurulur (`js/recipe.js`, `loadWikipedia`). Yüklenirken dönen simge, hata olursa "Tekrar dene" düğmesi gösterilir.
+
+Projede hiçbir API anahtarı yoktur.
+
+## Ekran görüntüleri
+
+| Masaüstü | Telefon |
+|---|---|
+| ![Ana sayfa, masaüstü](img/screenshots/anasayfa-masaustu.jpg) | ![Ana sayfa, telefon](img/screenshots/anasayfa-telefon.jpg) |
+| ![Tarifler, tatlılar filtresi](img/screenshots/tarifler-masaustu.jpg) | ![Tarifler, açık mobil menü](img/screenshots/tarifler-telefon-menu.jpg) |
+| ![Tarif detayı](img/screenshots/tarif-masaustu.jpg) | ![Tarif detayı, telefon](img/screenshots/tarif-telefon.jpg) |
+| ![İletişim formu](img/screenshots/iletisim-masaustu.jpg) | ![İletişim formu, hata mesajları](img/screenshots/iletisim-telefon-hatalar.jpg) |
+| ![Favoriler, boş durum](img/screenshots/favoriler-masaustu.jpg) | |
+
 ## Klasör yapısı
 
 ```
@@ -41,78 +123,6 @@ img/tarifler/             35 yemek fotoğrafı (Wikimedia Commons)
 img/screenshots/          README ekran görüntüleri
 ```
 
-## Kullanılan veri kaynakları ve API
-
-1. **`data.json` (projenin kendi veri dosyası):** Tüm tarifler, `fetch` + `async/await` ile bu dosyadan okunur (`js/app.js`, `fetchData` fonksiyonu).
-2. **Vikipedi REST API'si** — `https://tr.wikipedia.org/api/rest_v1/page/summary/{başlık}`: Ücretsiz, herkese açık ve **anahtar gerektirmez**. Tarif sayfasındaki "Bu yemek hakkında" kutusu bu API'den canlı olarak doldurulur (`js/recipe.js`, `loadWikipedia`). Yüklenirken dönen simge, hata olursa "Tekrar dene" düğmesi gösterilir.
-
-Projede hiçbir API anahtarı yoktur.
-
-## Gereksinimlerin karşılandığı yerler
-
-### HTML
-
-| Gereksinim | Dosya ve satır |
-|---|---|
-| En az 3 ayrı sayfa | 5 sayfa: `index.html`, `tarifler.html`, `tarif.html`, `favoriler.html`, `iletisim.html` |
-| Ortak gezinme menüsü | Her sayfada aynı `<header>` ve `<nav>`: ör. `index.html`, 19–45. satırlar |
-| Anlamsal etiketler | `header` (index.html:19), `nav` (index.html:26), `main` (index.html:47), `section` (ana sayfadaki her bölüm), `article` (tarif.html:50, kartlar js/app.js:260), `aside` (tarifler.html:77, iletisim.html:115), `footer` (index.html:161), ayrıca `figure`, `figcaption`, `dl`, `fieldset`, `legend`, `details` |
-| meta viewport | Her sayfanın 5. satırı |
-| Doğrulama nitelikli form | iletisim.html:65 (`required minlength="3"`), :70 (`type="email" required`), :93 (`required minlength="20" maxlength="600"`), ayrıca `select required` ve onay kutusu `required` |
-| Görsellerde anlamlı alt metin | Her tarif fotoğrafının `data.json` içinde ayrı `imageAlt` açıklaması vardır (ör. "Bakır sahanda domatesli menemen"); JS'de js/app.js:260 `createRecipeCard`. Ana sayfadaki kategori fotoğrafları da ait oldukları tarifin açıklamasını alır (js/home.js:28); logoların alt metni "Sofra Defteri logosu: pembe zemin üzerinde buharı tüten bir çorba kâsesi"dir. Sitede alt metni boş olan görsel yoktur |
-
-### CSS (`css/style.css`)
-
-| Gereksinim | Satır |
-|---|---|
-| Tek harici stil dosyası | `css/style.css` (bütün sayfalarda tek `<link>`) |
-| CSS değişkenleri | 24 (`:root`: renkler, pastel tonlar, kategori renkleri, yazı tipleri), 73 (`.dark` koyu tema değişkenleri) |
-| Flexbox | 237 (`.header-inner`), 491 (`.hero-search`), 745 (`.meta-list`), ayrıca düğmeler, filtre etiketleri |
-| CSS Grid | 523 (`.hero-collage`, `grid-row: span 2`), 589 (`.category-grid`), 683 (`.card-grid`), 805 (`.listing`), 902 (`.recipe-facts`) |
-| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1242 (600px, tablet), 1257 (960px, masaüstü), 1305 (1200px, geniş ekran) |
-| Mobilde açılıp kapanan menü | 294 (`.main-nav` gizli), 307 (`.main-nav.is-open`), masaüstünde 1257. satırdan sonra her zaman görünür; JS: js/app.js:374 |
-| transition / animation | 111, 367 (transition); 1214–1217 (`@keyframes` spin, shimmer, fade-up, pop) |
-| :hover ve :focus | 134 (`:focus-visible`), 329, 369, 406 (`.input:focus`), 701 (`.recipe-card:hover`, `:focus-within`) |
-| Ek | Yazı renkleri açık ve koyu temada WCAG AA kontrast oranını (en az 4,5:1) sağlar (`--color-primary-text`, `--color-on-primary`); `prefers-reduced-motion` desteği, yazdırma stili (`@media print`), `[hidden]` kuralı (117); süslemeler sözde öğelerle (`::before`) yapıldı: fotoğraf bantları 548, defter spirali 949, tırtıklı alt bilgi kenarı 1157 |
-
-### JavaScript: DOM ve olaylar
-
-| Gereksinim | Dosya ve satır |
-|---|---|
-| Harici .js, satır içi olay yok | HTML'lerde hiç `onclick` / `onsubmit` vb. yoktur; tüm olaylar `addEventListener` ile bağlanır |
-| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:219), `input` (js/recipes.js:176, js/contact.js:165), `submit` (js/contact.js:189), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:183), `keydown` (js/app.js:391), `scroll` (js/app.js:420), `storage` (js/app.js:434) |
-| JSON verisinden createElement ile dinamik öğe | js/app.js:28 (`createElement` yardımcısı), :260 (`createRecipeCard`), :293 (`renderCards`); kategori kutuları, filtre seçenekleri, malzeme listesi, adımlar ve formdaki tarif listesi de JSON'dan üretilir |
-| Arama veya filtreleme | js/recipes.js:62 (`matchesSearch`: Türkçe karakterden bağımsız, çok kelimeli arama), :80 (`getFilteredRecipes`: kategori + süre + zorluk + sıralama) |
-| classList ile görünüm değiştirme | Koyu tema js/app.js:399; mobil menü js/app.js:374; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:86; favori kalbi js/app.js:225; form alanı hata durumu js/contact.js:72 |
-
-### JavaScript: veri
-
-| Gereksinim | Dosya ve satır |
-|---|---|
-| fetch ve async/await | js/app.js:61 (`data.json`), js/recipe.js:118 (Vikipedi API) |
-| Yükleniyor ve hata durumları | js/app.js:302 (iskelet kartlar), :311 (dönen simge), :320 (`renderStatus`: hata + "Tekrar dene"); tarif bulunamazsa ayrı hata ekranı |
-| localStorage | Favoriler js/app.js:140–178, son bakılan tarifler js/app.js:185, tema tercihi js/app.js:411, form taslağı js/contact.js:109–142 |
-
-### JavaScript: form
-
-| Gereksinim | Dosya ve satır |
-|---|---|
-| preventDefault ile doğrulama | js/contact.js:189–190 |
-| Hata mesajı ilgili alanın yanında | js/contact.js:72 (`showFieldState`), her alanın altındaki `<p class="field-error">` |
-| Başarılı gönderimde geri bildirim | js/contact.js:199–201 (yeşil `#form-success` kutusunda teşekkür mesajı), ardından form ve taslak temizlenir |
-
-### Güvenli kodlama
-
-- Projede **hiç `innerHTML` kullanılmamıştır.** Kullanıcı girdisi ve API'den gelen metin dahil bütün metinler `textContent` ile yazılır (js/app.js:28 `createElement`). Örneğin ad alanına `<img src=x onerror=alert(1)>` yazıldığında yalnızca düz metin olarak görünür.
-- Dışarıdan gelen bağlantılar (Vikipedi, Commons) yalnızca `https://` ile başlıyorsa kullanılır (`isSafeUrl`).
-- API anahtarı gerektiren servis kullanılmamıştır.
-
-### Kod yönetimi
-
-- `css/`, `js/`, `img/` klasörleri; her JS dosyası tek bir sayfadan ya da ortak işten sorumludur.
-- Proje GitHub deposuna, her biri tek bir işi anlatan commit'lerle birkaç gün içinde gönderildi (sayfalar, stil dosyası, veri ve fotoğraflar, ortak JS, arama/filtre, tarif sayfası, form, README); commit geçmişi depodaki **Commits** sayfasında görülebilir.
-- Fonksiyon ve değişken adları açıklayıcıdır (`getFilteredRecipes`, `changeServings`, `renderDataError` ...); dosyaların başında ve önemli bölümlerde Türkçe açıklamalar vardır.
-
 ## Fotoğraf kaynakları
 
 35 yemek fotoğrafının tamamı **Wikimedia Commons**'tan, sahiplerinin belirttiği özgür lisanslarla (CC BY, CC BY-SA, CC0, kamu malı) alınmıştır. Her fotoğrafın sahibi, lisansı ve kaynak bağlantısı `data.json` içindeki `imageCredit` alanında kayıtlıdır ve tarif sayfasında fotoğrafın altında gösterilir.
@@ -124,15 +134,7 @@ Projede hiçbir API anahtarı yoktur.
 - VS Code'da **Live Server** eklentisi: `index.html` → sağ tık → *Open with Live Server*
 - ya da proje klasöründe: `python -m http.server 8000` → tarayıcıda `http://localhost:8000`
 
-## Ekran görüntüleri
-
-| Masaüstü | Telefon |
-|---|---|
-| ![Ana sayfa, masaüstü](img/screenshots/anasayfa-masaustu.jpg) | ![Ana sayfa, telefon](img/screenshots/anasayfa-telefon.jpg) |
-| ![Tarifler, tatlılar filtresi](img/screenshots/tarifler-masaustu.jpg) | ![Tarifler, açık mobil menü](img/screenshots/tarifler-telefon-menu.jpg) |
-| ![Tarif detayı](img/screenshots/tarif-masaustu.jpg) | ![Tarif detayı, telefon](img/screenshots/tarif-telefon.jpg) |
-| ![İletişim formu](img/screenshots/iletisim-masaustu.jpg) | ![İletişim formu, hata mesajları](img/screenshots/iletisim-telefon-hatalar.jpg) |
-| ![Favoriler, boş durum](img/screenshots/favoriler-masaustu.jpg) | |
+Sayfa dosyaya çift tıklanarak açılırsa tarifler yüklenemez; bu durumda site, sebebini açıklayan bir mesaj ve aynı sayfayı yayındaki sitede açan bir düğme gösterir (`js/app.js`, `renderDataError`).
 
 ## Yapay zekâ kullanımı beyanı
 
