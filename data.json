@@ -1,5 +1,4 @@
 {
- "site": "Sofra Defteri",
  "categories": [
   {
    "name": "Çorbalar",
@@ -245,7 +244,7 @@
     "Pirinci suyla yumuşayana kadar haşlayın.",
     "Yoğurt, yumurta sarısı ve unu ayrı bir kapta çırpın.",
     "Haşlama suyundan birkaç kepçe alıp yoğurtlu karışıma azar azar ekleyerek ılıştırın.",
-    "Karışımı tencereye yavaşça dökün ve sürekli karıştırarak bir taşım kaynatın.",
+    "Karışımı tencereye yavaşça dökün, tuzunu ekleyin ve sürekli karıştırarak bir taşım kaynatın.",
     "Naneyi tereyağında kızdırıp üzerine gezdirin."
    ],
    "tip": "Yoğurdu ılıştırmadan eklerseniz çorba keser; acele etmeyin.",
@@ -519,7 +518,7 @@
    ],
    "steps": [
     "Eti kendi suyunu çekene kadar kavurun, soğanı ekleyin.",
-    "Salça ve domatesi ekleyip üzerini geçecek kadar sıcak su ile 1 saat pişirin.",
+    "Salça, domates, tuz ve karabiberi ekleyip üzerini geçecek kadar sıcak su ile 1 saat pişirin.",
     "Patlıcanları közleyin, kabuklarını soyup ince kıyın.",
     "Tereyağında unu kavurun, sütü ekleyip beşamel hazırlayın; patlıcan ve kaşarı katın.",
     "Beğendiyi tabağa yayıp ortasına eti koyarak servis edin."
@@ -585,7 +584,7 @@
     "Ertesi gün suyunu değiştirip 15 dakika haşlayın, süzün.",
     "Tereyağında eti ve soğanı kavurun, salçaları ekleyin.",
     "Fasulye ve üzerini 3 parmak geçecek sıcak suyu ekleyin.",
-    "Kısık ateşte fasulyeler yumuşayana kadar 1,5 saat pişirin."
+    "Tuz ve pul biberi ekleyip kısık ateşte fasulyeler yumuşayana kadar 1,5 saat pişirin."
    ],
    "tip": "Tuzu pişirmenin sonunda ekleyin; erken tuz fasulyenin kabuğunu sertleştirir.",
    "image": "img/tarifler/kuru-fasulye.jpg",
@@ -726,7 +725,7 @@
     "Soğanı ekleyip pembeleşene kadar pişirin, salçayı ekleyin.",
     "Sıcak suyu ekleyip kapağı kapalı 1 saat pişirin.",
     "Küp havuç ve patatesi ekleyip 20 dakika daha pişirin.",
-    "Kekik ve karabiberle tatlandırıp pilavla servis edin."
+    "Tuz, karabiber ve kekikle tatlandırıp pilavla servis edin."
    ],
    "tip": "Eti tencereye az az ekleyin ki haşlanmasın, mühürlensin.",
    "image": "img/tarifler/tas-kebabi.jpg",
@@ -1269,7 +1268,7 @@
     "Un, yumurta, ılık su ve tuzla ele yapışmayan sert bir hamur yoğurup 10 bezeye ayırın, 30 dakika dinlendirin.",
     "Bezeleri tepsi büyüklüğünde açın.",
     "Her yufkayı kaynar suda 1 dakika haşlayıp soğuk suya alın.",
-    "Tepsiye yufkaları eritilmiş tereyağı sürerek dizin, ortasına peynirli harcı koyun.",
+    "Tepsiye yufkaları eritilmiş tereyağı sürerek dizin, ortasına ezilmiş peynir ve kıyılmış maydanozu yayın.",
     "Üstünü kapatıp 190 derecede kızarana kadar 40 dakika pişirin."
    ],
    "tip": "İlk ve son yufkayı haşlamadan kullanmak böreğe çıtır bir kabuk verir.",
@@ -1331,7 +1330,7 @@
    ],
    "tip": "Hamuru dinlendirmek açarken yırtılmasını önler.",
    "image": "img/tarifler/gozleme.jpg",
-   "imageAlt": "Tahta üzerinde peynirli gözleme dilimleri",
+   "imageAlt": "Tahta üzerinde iki dilim sacda pişmiş gözleme",
    "imageCredit": {
     "author": "Maderibeyza",
     "license": "CC BY-SA 3.0",
@@ -1467,7 +1466,7 @@
    ],
    "tip": "Harcı tamamen soğumadan hamura koymayın, hamur yumuşar.",
    "image": "img/tarifler/pide.jpg",
-   "imageAlt": "Kıymalı pide dilimleri ve közlenmiş biber",
+   "imageAlt": "Kıymalı pide dilimleri ve üzerinde yeşil biber",
    "imageCredit": {
     "author": "E4024",
     "license": "CC BY-SA 4.0",
@@ -1642,11 +1641,11 @@
     "Sütü ekleyip kaynayana kadar karıştırın, şekeri ekleyin.",
     "Pirinç ununu az sütle açıp tencereye ekleyin, 10 dakika koyulaştırın.",
     "Vanilyayı ekleyip fırın kaplarına paylaştırın.",
-    "Kapları su dolu tepsiye dizip fırının üst ızgarasında üzeri kızarana kadar pişirin."
+    "Kapları su dolu tepsiye dizip fırının üst ızgarasında üzeri kızarana kadar pişirin; soğuyunca tarçınla servis edin."
    ],
    "tip": "Kapların su dolu tepsiye konması sütlacın alttan yanmasını önler.",
    "image": "img/tarifler/sutlac.jpg",
-   "imageAlt": "Toprak kasede fıstıklı fırın sütlaç",
+   "imageAlt": "Toprak kasede üzerine kuruyemiş serpilmiş fırın sütlaç",
    "imageCredit": {
     "author": "E4024",
     "license": "CC BY-SA 4.0",
@@ -2095,7 +2094,7 @@
    ],
    "tip": "Yumurtayı çok karıştırmayın; menemen kremamsı kalmalı.",
    "image": "img/tarifler/menemen.jpg",
-   "imageAlt": "Bakır sahanda domatesli menemen",
+   "imageAlt": "Kulplu sahanda domatesli menemen",
    "imageCredit": {
     "author": "E4024",
     "license": "CC BY-SA 4.0",
@@ -2261,7 +2260,7 @@
    ],
    "steps": [
     "Tereyağını tavada eritip mısır ununu ekleyin, kokusu çıkana kadar kavurun.",
-    "Suyu ekleyip sürekli karıştırın.",
+    "Suyu ve tuzu ekleyip sürekli karıştırın.",
     "Kıvamı koyulaşınca peyniri ekleyin.",
     "Peynir eriyip tereyağı yüzeye çıkana kadar karıştırmadan pişirin."
    ],

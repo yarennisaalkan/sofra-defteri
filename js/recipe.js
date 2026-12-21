@@ -33,6 +33,37 @@
 
   /* ----- Malzemeler ve porsiyon ----- */
 
+  // Porsiyon değişince çok küçülen ya da büyüyen miktarı okunaklı bir ölçüye çevirir
+  // (SSS'deki ölçüler: 1 su bardağı 200 ml, yemek kaşığı 15 ml, tatlı kaşığı 10 ml, çay kaşığı 5 ml)
+  const SMALLER_UNIT = {
+    'litre': ['su bardağı', 5],
+    'kilogram': ['gram', 1000],
+    'su bardağı': ['yemek kaşığı', 200 / 15],
+    'yemek kaşığı': ['çay kaşığı', 3],
+    'tatlı kaşığı': ['çay kaşığı', 2]
+  };
+  const LARGER_UNIT = { // [yeni birim, bölen, en az kaç olunca çevrilir]
+    'çay kaşığı': ['yemek kaşığı', 3, 6],
+    'tatlı kaşığı': ['yemek kaşığı', 1.5, 6],
+    'yemek kaşığı': ['su bardağı', 200 / 15, 14],
+    'gram': ['kilogram', 1000, 1000]
+  };
+
+  function toReadableUnit(amount, startUnit) {
+    let value = amount;
+    let unit = startUnit;
+    while (value < 0.5 && SMALLER_UNIT[unit]) {
+      value *= SMALLER_UNIT[unit][1];
+      unit = SMALLER_UNIT[unit][0];
+    }
+    while (LARGER_UNIT[unit] && value >= LARGER_UNIT[unit][2]) {
+      value /= LARGER_UNIT[unit][1];
+      unit = LARGER_UNIT[unit][0];
+    }
+    if (unit === 'gram') value = Math.max(1, Math.round(value)); // "6 ¼ gram" yerine "6 gram"
+    return { value, unit };
+  }
+
   function renderIngredients() {
     const ratio = servings / recipe.servings;
     const items = recipe.ingredients.map((ingredient, index) => {
@@ -46,9 +77,11 @@
       const text = SD.createElement('span');
       if (ingredient.amount !== null) {
         let value = ingredient.amount * ratio;
-        if (COUNTABLE_UNITS.includes(ingredient.unit)) value = Math.max(0.5, Math.round(value * 2) / 2);
+        let unit = ingredient.unit;
+        if (COUNTABLE_UNITS.includes(unit)) value = Math.max(0.5, Math.round(value * 2) / 2);
+        else if (ratio !== 1) ({ value, unit } = toReadableUnit(value, unit)); // tarifin kendi ölçüleri olduğu gibi kalır
         const amount = SD.formatAmount(value);
-        text.append(SD.createElement('span', { className: 'amount', text: (amount + ' ' + ingredient.unit).trim() }), document.createTextNode(' '));
+        text.append(SD.createElement('span', { className: 'amount', text: (amount + ' ' + unit).trim() }), document.createTextNode(' '));
       }
       text.append(document.createTextNode(ingredient.name));
 

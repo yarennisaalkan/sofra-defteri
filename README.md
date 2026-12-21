@@ -34,7 +34,7 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 | Anlamsal etiketler | `header` (index.html:19), `nav` (index.html:26), `main` (index.html:47), `section` (ana sayfadaki her bölüm), `article` (tarif.html:50, kartlar js/app.js:261), `aside` (tarifler.html:77, iletisim.html:115), `footer` (index.html:161), ayrıca `figure`, `figcaption`, `dl`, `fieldset`, `legend`, `details` |
 | meta viewport | Her sayfanın 5. satırı |
 | Doğrulama nitelikli form | iletisim.html:65 (`required minlength="3"`), :70 (`type="email" required`), :93 (`required minlength="20" maxlength="600"`), ayrıca `select required` ve onay kutusu `required` |
-| Görsellerde anlamlı alt metin | Her tarif fotoğrafının `data.json` içinde ayrı `imageAlt` açıklaması vardır (ör. "Bakır sahanda domatesli menemen"); JS'de js/app.js:261 `createRecipeCard`. Ana sayfadaki kategori fotoğrafları da ait oldukları tarifin açıklamasını alır (js/home.js:28); logoların alt metni "Sofra Defteri logosu: pembe zemin üzerinde buharı tüten bir çorba kâsesi"dir. Sitede alt metni boş olan görsel yoktur |
+| Görsellerde anlamlı alt metin | Her tarif fotoğrafının `data.json` içinde ayrı `imageAlt` açıklaması vardır (ör. "Kulplu sahanda domatesli menemen"); JS'de js/app.js:261 `createRecipeCard`. Ana sayfadaki kategori fotoğrafları da ait oldukları tarifin açıklamasını alır (js/home.js:28); logoların alt metni "Sofra Defteri logosu: pembe zemin üzerinde buharı tüten bir çorba kâsesi"dir. Sitede alt metni boş olan görsel yoktur |
 
 ### CSS (`css/style.css`)
 
@@ -55,16 +55,16 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 | Gereksinim | Dosya ve satır |
 |---|---|
 | Harici .js, satır içi olay yok | HTML'lerde hiç `onclick` / `onsubmit` vb. yoktur; tüm olaylar `addEventListener` ile bağlanır |
-| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:219), `input` (js/recipes.js:176, js/contact.js:165), `submit` (js/contact.js:189), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:183), `keydown` (js/app.js:404), `scroll` (js/app.js:441), `storage` (js/app.js:455) |
+| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:252), `input` (js/recipes.js:176, js/contact.js:165), `submit` (js/contact.js:189), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:183), `keydown` (js/app.js:404), `scroll` (js/app.js:441), `storage` (js/app.js:455) |
 | JSON verisinden createElement ile dinamik öğe | js/app.js:29 (`createElement` yardımcısı), :261 (`createRecipeCard`), :294 (`renderCards`); kategori kutuları, filtre seçenekleri, malzeme listesi, adımlar ve formdaki tarif listesi de JSON'dan üretilir |
 | Arama veya filtreleme | js/recipes.js:62 (`matchesSearch`: Türkçe karakterden bağımsız, çok kelimeli arama), :80 (`getFilteredRecipes`: kategori + süre + zorluk + sıralama) |
-| classList ile görünüm değiştirme | Koyu tema js/app.js:412; mobil menü js/app.js:387; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:86; favori kalbi js/app.js:226; form alanı hata durumu js/contact.js:72 |
+| classList ile görünüm değiştirme | Koyu tema js/app.js:412; mobil menü js/app.js:387; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:119; favori kalbi js/app.js:226; form alanı hata durumu js/contact.js:72 |
 
 ### JavaScript: veri
 
 | Gereksinim | Dosya ve satır |
 |---|---|
-| fetch ve async/await | js/app.js:62 (`data.json`), js/recipe.js:118 (Vikipedi API) |
+| fetch ve async/await | js/app.js:62 (`data.json`), js/recipe.js:151 (Vikipedi API) |
 | Yükleniyor ve hata durumları | js/app.js:303 (iskelet kartlar), :312 (dönen simge), :321 (`renderStatus`: hata + "Tekrar dene"); tarif bulunamazsa ayrı hata ekranı |
 | localStorage | Favoriler js/app.js:141–179, son bakılan tarifler js/app.js:186, tema tercihi js/app.js:424, form taslağı js/contact.js:109–142 |
 
