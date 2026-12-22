@@ -27,7 +27,8 @@
         const value = input.value.trim();
         if (!value) return 'Lütfen adınızı ve soyadınızı yazın.';
         if (value.length < 3) return 'Ad soyad en az 3 karakter olmalı.';
-        if (!/^[a-zA-ZçğıöşüÇĞİÖŞÜâîûÂÎÛ' .-]+$/.test(value)) return 'Ad soyad yalnızca harflerden oluşmalı.';
+        // \p{L}: her dilden harf (ç, ğ, é, ë ...); en az iki harf olmalı, "---" gibi girdiler kabul edilmez
+        if (!/^[\p{L}' .-]+$/u.test(value) || (value.match(/\p{L}/gu) || []).length < 2) return 'Ad soyad yalnızca harflerden oluşmalı.';
         return '';
       }
     },
@@ -36,7 +37,8 @@
       validate: (input) => {
         const value = input.value.trim();
         if (!value) return 'E-posta adresinizi yazın.';
-        if (!EMAIL_PATTERN.test(value)) return 'Geçerli bir e-posta adresi girin (ör. ad@mail.com).';
+        // Tarayıcının kendi e-posta kontrolü (type="email") ve alan adında uzantı zorunluluğu birlikte
+        if (input.validity.typeMismatch || !EMAIL_PATTERN.test(value)) return 'Geçerli bir e-posta adresi girin (ör. ad@mail.com).';
         return '';
       }
     },

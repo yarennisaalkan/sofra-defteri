@@ -55,10 +55,10 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 | Gereksinim | Dosya ve satır |
 |---|---|
 | Harici .js, satır içi olay yok | HTML'lerde hiç `onclick` / `onsubmit` vb. yoktur; tüm olaylar `addEventListener` ile bağlanır |
-| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:252), `input` (js/recipes.js:176, js/contact.js:165), `submit` (js/contact.js:189), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:183), `keydown` (js/app.js:404), `scroll` (js/app.js:441), `storage` (js/app.js:455) |
+| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:252), `input` (js/recipes.js:176, js/contact.js:167), `submit` (js/contact.js:191), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:185), `keydown` (js/app.js:404), `scroll` (js/app.js:441), `storage` (js/app.js:455) |
 | JSON verisinden createElement ile dinamik öğe | js/app.js:29 (`createElement` yardımcısı), :261 (`createRecipeCard`), :294 (`renderCards`); kategori kutuları, filtre seçenekleri, malzeme listesi, adımlar ve formdaki tarif listesi de JSON'dan üretilir |
 | Arama veya filtreleme | js/recipes.js:62 (`matchesSearch`: Türkçe karakterden bağımsız, çok kelimeli arama), :80 (`getFilteredRecipes`: kategori + süre + zorluk + sıralama) |
-| classList ile görünüm değiştirme | Koyu tema js/app.js:412; mobil menü js/app.js:387; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:119; favori kalbi js/app.js:226; form alanı hata durumu js/contact.js:72 |
+| classList ile görünüm değiştirme | Koyu tema js/app.js:412; mobil menü js/app.js:387; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:119; favori kalbi js/app.js:226; form alanı hata durumu js/contact.js:74 |
 
 ### JavaScript: veri
 
@@ -66,15 +66,15 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 |---|---|
 | fetch ve async/await | js/app.js:62 (`data.json`), js/recipe.js:151 (Vikipedi API) |
 | Yükleniyor ve hata durumları | js/app.js:303 (iskelet kartlar), :312 (dönen simge), :321 (`renderStatus`: hata + "Tekrar dene"); tarif bulunamazsa ayrı hata ekranı |
-| localStorage | Favoriler js/app.js:141–179, son bakılan tarifler js/app.js:186, tema tercihi js/app.js:424, form taslağı js/contact.js:109–142 |
+| localStorage | Favoriler js/app.js:141–179, son bakılan tarifler js/app.js:186, tema tercihi js/app.js:424, form taslağı js/contact.js:111–144 |
 
 ### JavaScript: form
 
 | Gereksinim | Dosya ve satır |
 |---|---|
-| preventDefault ile doğrulama | js/contact.js:189–190 |
-| Hata mesajı ilgili alanın yanında | js/contact.js:72 (`showFieldState`), her alanın altındaki `<p class="field-error">` |
-| Başarılı gönderimde geri bildirim | js/contact.js:199–201 (yeşil `#form-success` kutusunda teşekkür mesajı), ardından form ve taslak temizlenir |
+| preventDefault ile doğrulama | js/contact.js:191–192 |
+| Hata mesajı ilgili alanın yanında | js/contact.js:74 (`showFieldState`), her alanın altındaki `<p class="field-error">` |
+| Başarılı gönderimde geri bildirim | js/contact.js:201–203 (yeşil `#form-success` kutusunda teşekkür mesajı), ardından form ve taslak temizlenir |
 
 ### Güvenli kodlama
 
