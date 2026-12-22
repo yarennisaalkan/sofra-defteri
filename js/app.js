@@ -189,13 +189,13 @@
     writeList(STORAGE_KEYS.recent, recent.slice(0, RECENT_LIMIT));
   }
 
-  // Veride artık bulunmayan tarifleri favorilerden ve son bakılanlardan temizler
+  // Veride artık bulunmayan ya da tekrar eden tarifleri favorilerden ve son bakılanlardan temizler
   // (yoksa menüdeki sayı, sayfada görünen tarif sayısından fazla olurdu).
   function removeUnknownIds(data) {
     const known = (id) => data.recipes.some((recipe) => recipe.id === id);
     [STORAGE_KEYS.favorites, STORAGE_KEYS.recent].forEach((key) => {
       const list = readList(key);
-      const cleaned = list.filter(known);
+      const cleaned = [...new Set(list)].filter(known); // Set: aynı tarif iki kez kayıtlıysa bir kez kalır
       if (cleaned.length !== list.length) writeList(key, cleaned);
     });
     updateFavoriteBadges();

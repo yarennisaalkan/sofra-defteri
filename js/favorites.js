@@ -9,7 +9,19 @@
   const clearButton = document.getElementById('clear-favorites');
   let data = null;
 
+  // Klavyeyle kalbe basılıp kart kaldırılınca odak sayfanın başına düşmesin:
+  // sıradaki kartın kalbine, liste boşaldıysa "Tariflere göz at" bağlantısına geçer.
+  function restoreFocus(cardIndex) {
+    const buttons = grid.querySelectorAll('.fav-button');
+    const target = buttons[Math.min(cardIndex, buttons.length - 1)] || grid.querySelector('a');
+    if (target) target.focus();
+  }
+
   function render() {
+    const focused = document.activeElement;
+    const hadFocus = grid.contains(focused) || focused === clearButton;
+    const cardIndex = [...grid.querySelectorAll('.fav-button')].indexOf(focused);
+
     const favorites = SD.getFavoriteIds()
       .map((id) => SD.findRecipe(data, id))
       .filter(Boolean); // silinmiş tarifleri atla
@@ -23,10 +35,11 @@
         message: 'Beğendiğiniz tariflerin fotoğrafındaki kalp simgesine dokunun, burada listelensin.',
         action: { text: 'Tariflere göz at', href: 'tarifler.html' }
       });
-      return;
+    } else {
+      summary.textContent = favorites.length + ' kayıtlı tarif';
+      SD.renderCards(grid, favorites, data);
     }
-    summary.textContent = favorites.length + ' kayıtlı tarif';
-    SD.renderCards(grid, favorites, data);
+    if (hadFocus && !grid.contains(document.activeElement)) restoreFocus(Math.max(cardIndex, 0));
   }
 
   async function init() {
