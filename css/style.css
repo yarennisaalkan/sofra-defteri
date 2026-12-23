@@ -790,7 +790,7 @@ select.input {
 .page-header p { margin: 0; color: var(--color-text-soft); max-width: 40rem; }
 
 .breadcrumb ol {
-  display: flex;
+  display: flex; align-items: baseline;
   flex-wrap: wrap;
   gap: .25rem;
   margin: 0 0 1rem;
@@ -1301,7 +1301,7 @@ textarea.input { resize: vertical; min-height: 140px; }
   .recipe-content { grid-template-columns: 380px 1fr; align-items: start; gap: 3rem; }
   .recipe-content .ingredients-panel { position: sticky; top: calc(var(--header-height) + 2rem); }
 
-  .contact-layout { grid-template-columns: 1.5fr 1fr; gap: 3.5rem; align-items: start; }
+  .contact-layout { grid-template-columns: 1.7fr 1fr; gap: 3.5rem; align-items: start; }
   .footer-grid { grid-template-columns: 2fr 1fr 1fr 1.4fr; }
 }
 
