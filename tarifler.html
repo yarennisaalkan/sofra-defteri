@@ -60,16 +60,16 @@
         <div class="search-field">
           <svg class="icon" aria-hidden="true"><use href="#search"></use></svg>
           <label class="visually-hidden" for="ara">Tarif veya malzeme ara</label>
-          <input class="input" type="search" id="ara" placeholder="Tarif ya da malzeme ara (ör. patlıcan)" autocomplete="off" maxlength="50">
+          <input class="input" type="search" id="ara" placeholder="Tarif ya da malzeme ara" autocomplete="off" maxlength="50">
         </div>
         <button class="btn btn--ghost filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters"><svg class="icon" aria-hidden="true"><use href="#filter"></use></svg> Filtrele</button>
         <div>
           <label class="visually-hidden" for="sort">Sırala</label>
           <select class="input" id="sort">
-            <option value="default">Önerilen sıralama</option>
+            <option value="default">Önerilen</option>
             <option value="name">Ada göre (A–Z)</option>
-            <option value="time-asc">Süreye göre (kısa → uzun)</option>
-            <option value="time-desc">Süreye göre (uzun → kısa)</option>
+            <option value="time-asc">En kısa süre</option>
+            <option value="time-desc">En uzun süre</option>
           </select>
         </div>
       </div>

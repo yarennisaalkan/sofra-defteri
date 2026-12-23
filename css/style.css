@@ -1310,3 +1310,12 @@ textarea.input { resize: vertical; min-height: 140px; }
   .category-grid { grid-template-columns: repeat(6, 1fr); }
   .category-card-body strong { font-size: 1.1rem; }
 }
+
+/* Çok dar telefonlar (360px altı): kutulardaki yazılar ve sıralama seçenekleri kesilmesin */
+@media (max-width: 359px) {
+  .input { padding-inline: .8rem; font-size: .92rem; }
+  .search-field .input { padding-left: 2.6rem; }
+  select.input { padding-right: 2.2rem; background-position: right .7rem center; }
+  .hero-search .btn { padding-inline: 1.1rem; }
+  .toolbar { grid-template-columns: 1fr; }
+}

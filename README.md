@@ -44,7 +44,7 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 | CSS değişkenleri | 24 (`:root`: renkler, pastel tonlar, kategori renkleri, yazı tipleri), 73 (`.dark` koyu tema değişkenleri) |
 | Flexbox | 238 (`.header-inner`), 493 (`.hero-search`), 747 (`.meta-list`), ayrıca düğmeler, filtre etiketleri |
 | CSS Grid | 525 (`.hero-collage`, `grid-row: span 2`), 591 (`.category-grid`), 685 (`.card-grid`), 807 (`.listing`), 904 (`.recipe-facts`) |
-| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1246 (600px, tablet), 1261 (960px, masaüstü), 1309 (1200px, geniş ekran) |
+| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1246 (600px, tablet), 1261 (960px, masaüstü), 1309 (1200px, geniş ekran); ayrıca 1315 (360px altı çok dar telefonlarda kutu yazıları kesilmesin diye) |
 | Mobilde açılıp kapanan menü | 295 (`.main-nav` gizli), 308 (`.main-nav.is-open`), masaüstünde 1261. satırdan sonra her zaman görünür; JS: js/app.js:387 |
 | transition / animation | 111, 368 (transition); 1218–1221 (`@keyframes` spin, shimmer, fade-up, pop) |
 | :hover ve :focus | 135 (`:focus-visible`), 330, 370, 407 (`.input:focus`), 703 (`.recipe-card:hover`, `:focus-within`) |
