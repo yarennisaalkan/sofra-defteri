@@ -151,6 +151,6 @@ Bu projede **Claude (Anthropic) yapay zekâ asistanından** yararlanılmıştır
 - **İçerik:** 35 tarifin metinleri (malzemeler, adımlar, püf noktaları) asistan tarafından taslak olarak yazıldı; ölçüler internetteki yaygın tariflerle (yemek.com, Arçelik, Milliyet) karşılaştırılıp gerekli yerlerde düzeltildi.
 - **Fotoğraflar:** Asistan, Wikimedia Commons'ta özgür lisanslı fotoğrafları buldu ve lisans bilgilerini kaydetti; yemeğe uymayan fotoğraflar (ör. "Menemen" araması sonucu gelen ilçe fotoğrafı) elenip değiştirildi.
 - **Test:** Asistan siteyi tarayıcıda telefon ve masaüstü boyutlarında açarak menü, arama, filtreler, porsiyon hesabı, favoriler, form doğrulaması ve koyu temayı denedi; W3C doğrulayıcısı, Lighthouse ve axe-core ile denetledi ve bulunan hataları düzeltti. README'deki ekran görüntülerini de asistan aldı.
-- **README:** Bu README metni asistan tarafından yazıldı; dosya ve satır numaraları koddan kontrol edilerek eklendi.
+- **README:** Bu README metni asistan tarafından yazıldı; dosya ve satır numaraları koddan kontrol edilerek eklendi. README'yi ben de okuyup kontrol ettim; fotoğraf kaynaklarının doğruluğunu sorgulamam üzerine yeniden incelendi ve iki eksik tamamlandı: fotoğrafların küçültülüp sıkıştırıldığı notu ve bu beyana logo, ikonlar, ekran görüntüleri ve README'nin de asistan tarafından hazırlandığı bilgisi.
 
 Site yerel sunucuda ve tarayıcıda çalıştırılarak tarafımdan denendi. Hazır şablon kullanılmamış, başka bir öğrencinin ya da internetteki bir projenin kodu kopyalanmamıştır.
