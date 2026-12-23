@@ -44,18 +44,18 @@ Site **hiçbir çerçeve veya kütüphane kullanılmadan**, yalnızca HTML, CSS 
 | CSS değişkenleri | 24 (`:root`: renkler, pastel tonlar, kategori renkleri, yazı tipleri), 73 (`.dark` koyu tema değişkenleri) |
 | Flexbox | 238 (`.header-inner`), 493 (`.hero-search`), 747 (`.meta-list`), ayrıca düğmeler, filtre etiketleri |
 | CSS Grid | 525 (`.hero-collage`, `grid-row: span 2`), 591 (`.category-grid`), 685 (`.card-grid`), 807 (`.listing`), 904 (`.recipe-facts`) |
-| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1245 (600px, tablet), 1260 (960px, masaüstü), 1308 (1200px, geniş ekran) |
-| Mobilde açılıp kapanan menü | 295 (`.main-nav` gizli), 308 (`.main-nav.is-open`), masaüstünde 1260. satırdan sonra her zaman görünür; JS: js/app.js:387 |
-| transition / animation | 111, 368 (transition); 1217–1220 (`@keyframes` spin, shimmer, fade-up, pop) |
+| En az iki kırılma noktası | Mobil öncelikli: temel kurallar telefon; 1246 (600px, tablet), 1261 (960px, masaüstü), 1309 (1200px, geniş ekran) |
+| Mobilde açılıp kapanan menü | 295 (`.main-nav` gizli), 308 (`.main-nav.is-open`), masaüstünde 1261. satırdan sonra her zaman görünür; JS: js/app.js:387 |
+| transition / animation | 111, 368 (transition); 1218–1221 (`@keyframes` spin, shimmer, fade-up, pop) |
 | :hover ve :focus | 135 (`:focus-visible`), 330, 370, 407 (`.input:focus`), 703 (`.recipe-card:hover`, `:focus-within`) |
-| Ek | Yazı renkleri açık ve koyu temada WCAG AA kontrast oranını (en az 4,5:1) sağlar (`--color-primary-text`, `--color-on-primary`); `prefers-reduced-motion` desteği, yazdırma stili (`@media print`), `[hidden]` kuralı (117); süslemeler sözde öğelerle (`::before`) yapıldı: fotoğraf bantları 550, defter spirali 951, tırtıklı alt bilgi kenarı 1159 |
+| Ek | Yazı renkleri açık ve koyu temada WCAG AA kontrast oranını (en az 4,5:1) sağlar (`--color-primary-text`, `--color-on-primary`); `prefers-reduced-motion` desteği, yazdırma stili (`@media print`), `[hidden]` kuralı (117); süslemeler sözde öğelerle (`::before`) yapıldı: fotoğraf bantları 550, defter spirali 952, tırtıklı alt bilgi kenarı 1160 |
 
 ### JavaScript: DOM ve olaylar
 
 | Gereksinim | Dosya ve satır |
 |---|---|
 | Harici .js, satır içi olay yok | HTML'lerde hiç `onclick` / `onsubmit` vb. yoktur; tüm olaylar `addEventListener` ile bağlanır |
-| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:252), `input` (js/recipes.js:176, js/contact.js:167), `submit` (js/contact.js:191), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:185), `keydown` (js/app.js:404), `scroll` (js/app.js:441), `storage` (js/app.js:455) |
+| En az 3 farklı olay | `click` (js/recipes.js:212, js/recipe.js:256), `input` (js/recipes.js:176, js/contact.js:167), `submit` (js/contact.js:191), `change` (js/recipes.js:185), `reset` (js/recipes.js:196), `blur` (js/contact.js:185), `keydown` (js/app.js:404), `scroll` (js/app.js:441), `storage` (js/app.js:455) |
 | JSON verisinden createElement ile dinamik öğe | js/app.js:29 (`createElement` yardımcısı), :261 (`createRecipeCard`), :294 (`renderCards`); kategori kutuları, filtre seçenekleri, malzeme listesi, adımlar ve formdaki tarif listesi de JSON'dan üretilir |
 | Arama veya filtreleme | js/recipes.js:62 (`matchesSearch`: Türkçe karakterden bağımsız, çok kelimeli arama), :80 (`getFilteredRecipes`: kategori + süre + zorluk + sıralama) |
 | classList ile görünüm değiştirme | Koyu tema js/app.js:412; mobil menü js/app.js:387; filtre paneli js/recipes.js:213; tamamlanan adım js/recipe.js:119; favori kalbi js/app.js:226; form alanı hata durumu js/contact.js:74 |
@@ -148,7 +148,7 @@ Bu projede **Claude (Anthropic) yapay zekâ asistanından** yararlanılmıştır
 
 - **Planlama:** Ödev yönergesi asistana verildi; asistan gereksinimleri madde madde bir kontrol listesine dönüştürdü; README'deki gereksinim tabloları bu listeye göre hazırlandı.
 - **Kod:** HTML, CSS ve JavaScript kodu asistan tarafından yazıldı; logo ve ikonlar da asistan tarafından SVG kodu olarak çizildi. Ben konuyu seçtim, renk ve tasarım isteklerini belirledim, örnek tasarımlar gösterdim ve siteyi gezerek bulduğum hataları bildirdim (İngilizce içerik, kategori ve tarif sayılarındaki tutarsızlıklar, eksik süreler, yanlış fotoğraf, arama düğmesinin yanlış yere götürmesi vb.); asistan bunları düzeltti. İlk sürüm İngilizce bir API kullanıyordu; bu sorunlar üzerine site kendi `data.json` dosyasıyla baştan yazıldı, ardından gösterdiğim örneklerden ilham alınarak pastel renkli bir "tarif defteri" tasarımına geçildi.
-- **İçerik:** 35 tarifin metinleri (malzemeler, adımlar, püf noktaları) asistan tarafından taslak olarak yazıldı; ölçüler internetteki yaygın tariflerle (yemek.com, Arçelik, Milliyet) karşılaştırılıp gerekli yerlerde düzeltildi.
+- **İçerik:** 35 tarifin metinleri (malzemeler, adımlar, püf noktaları) asistan tarafından yazıldı. Ölçüleri en çok şaşabilecek 12 tarifin (tatlılar, hamur işleri, mantı, yayla çorbası, kuymak) ölçüleri internetteki yaygın tariflerle (yemek.com, Arçelik, Milliyet) karşılaştırılıp gerekli yerlerde düzeltildi; diğer tarifler genel mutfak bilgisine dayanır.
 - **Fotoğraflar:** Asistan, Wikimedia Commons'ta özgür lisanslı fotoğrafları buldu ve lisans bilgilerini kaydetti; yemeğe uymayan fotoğraflar (ör. "Menemen" araması sonucu gelen ilçe fotoğrafı) elenip değiştirildi.
 - **Test:** Asistan siteyi tarayıcıda telefon ve masaüstü boyutlarında açarak menü, arama, filtreler, porsiyon hesabı, favoriler, form doğrulaması ve koyu temayı denedi; W3C doğrulayıcısı, Lighthouse ve axe-core ile denetledi ve bulunan hataları düzeltti. README'deki ekran görüntülerini de asistan aldı.
 - **README:** Bu README metni asistan tarafından yazıldı; dosya ve satır numaraları koddan kontrol edilerek eklendi. README'yi ben de okuyup kontrol ettim; fotoğraf kaynaklarının doğruluğunu sorgulamam üzerine yeniden incelendi ve iki eksik tamamlandı: fotoğrafların küçültülüp sıkıştırıldığı notu ve bu beyana logo, ikonlar, ekran görüntüleri ve README'nin de asistan tarafından hazırlandığı bilgisi.

@@ -226,6 +226,10 @@
     setText('recipe-title', recipe.name);
     setText('recipe-summary', recipe.summary);
     setText('fact-time', SD.formatTime(recipe.time));
+    // Islatma, bekletme gibi süreler hazırlık süresine dahil değildir; varsa ayrıca yazılır
+    if (recipe.timeNote) {
+      document.getElementById('fact-time').append(SD.createElement('small', { className: 'fact-note', text: ' + ' + recipe.timeNote }));
+    }
     setText('fact-servings', recipe.servings + ' kişilik');
     setText('fact-difficulty', recipe.difficulty);
     setText('fact-region', recipe.region);
