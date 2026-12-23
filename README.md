@@ -131,7 +131,7 @@ img/screenshots/          README ekran görüntüleri
 
 ## Fotoğraf kaynakları
 
-35 yemek fotoğrafının tamamı **Wikimedia Commons**'tan, sahiplerinin belirttiği özgür lisanslarla (CC BY, CC BY-SA, CC0, kamu malı) alınmıştır. Her fotoğrafın sahibi, lisansı ve kaynak bağlantısı `data.json` içindeki `imageCredit` alanında kayıtlıdır ve tarif sayfasında fotoğrafın altında gösterilir.
+35 yemek fotoğrafının tamamı **Wikimedia Commons**'tan, sahiplerinin belirttiği özgür lisanslarla (CC BY, CC BY-SA, CC0, kamu malı) alınmıştır. Her fotoğrafın sahibi, lisansı ve kaynak bağlantısı `data.json` içindeki `imageCredit` alanında kayıtlıdır ve tarif sayfasında fotoğrafın altında gösterilir. Fotoğraflar sitede hızlı yüklenmeleri için küçültülüp JPEG olarak yeniden sıkıştırılmıştır; lisansları bu değişikliğe izin verir ve değişiklik burada belirtilmiştir.
 
 ## Yerelde çalıştırma
 
@@ -147,9 +147,10 @@ Sayfa dosyaya çift tıklanarak açılırsa tarifler yüklenemez; bu durumda sit
 Bu projede **Claude (Anthropic) yapay zekâ asistanından** yararlanılmıştır. Nerede ve nasıl kullanıldığı:
 
 - **Planlama:** Ödev yönergesi asistana verildi; asistan gereksinimleri madde madde bir kontrol listesine dönüştürdü; README'deki gereksinim tabloları bu listeye göre hazırlandı.
-- **Kod:** HTML, CSS ve JavaScript kodu asistan tarafından yazıldı. Ben konuyu seçtim, renk ve tasarım isteklerini belirledim, örnek tasarımlar gösterdim ve siteyi gezerek bulduğum hataları bildirdim (İngilizce içerik, kategori ve tarif sayılarındaki tutarsızlıklar, eksik süreler, yanlış fotoğraf, arama düğmesinin yanlış yere götürmesi vb.); asistan bunları düzeltti. İlk sürüm İngilizce bir API kullanıyordu; bu sorunlar üzerine site kendi `data.json` dosyasıyla baştan yazıldı, ardından gösterdiğim örneklerden ilham alınarak pastel renkli bir "tarif defteri" tasarımına geçildi.
+- **Kod:** HTML, CSS ve JavaScript kodu asistan tarafından yazıldı; logo ve ikonlar da asistan tarafından SVG kodu olarak çizildi. Ben konuyu seçtim, renk ve tasarım isteklerini belirledim, örnek tasarımlar gösterdim ve siteyi gezerek bulduğum hataları bildirdim (İngilizce içerik, kategori ve tarif sayılarındaki tutarsızlıklar, eksik süreler, yanlış fotoğraf, arama düğmesinin yanlış yere götürmesi vb.); asistan bunları düzeltti. İlk sürüm İngilizce bir API kullanıyordu; bu sorunlar üzerine site kendi `data.json` dosyasıyla baştan yazıldı, ardından gösterdiğim örneklerden ilham alınarak pastel renkli bir "tarif defteri" tasarımına geçildi.
 - **İçerik:** 35 tarifin metinleri (malzemeler, adımlar, püf noktaları) asistan tarafından taslak olarak yazıldı; ölçüler internetteki yaygın tariflerle (yemek.com, Arçelik, Milliyet) karşılaştırılıp gerekli yerlerde düzeltildi.
 - **Fotoğraflar:** Asistan, Wikimedia Commons'ta özgür lisanslı fotoğrafları buldu ve lisans bilgilerini kaydetti; yemeğe uymayan fotoğraflar (ör. "Menemen" araması sonucu gelen ilçe fotoğrafı) elenip değiştirildi.
-- **Test:** Asistan siteyi tarayıcıda telefon ve masaüstü boyutlarında açarak menü, arama, filtreler, porsiyon hesabı, favoriler, form doğrulaması ve koyu temayı denedi; W3C doğrulayıcısı, Lighthouse ve axe-core ile denetledi ve bulunan hataları düzeltti.
+- **Test:** Asistan siteyi tarayıcıda telefon ve masaüstü boyutlarında açarak menü, arama, filtreler, porsiyon hesabı, favoriler, form doğrulaması ve koyu temayı denedi; W3C doğrulayıcısı, Lighthouse ve axe-core ile denetledi ve bulunan hataları düzeltti. README'deki ekran görüntülerini de asistan aldı.
+- **README:** Bu README metni asistan tarafından yazıldı; dosya ve satır numaraları koddan kontrol edilerek eklendi.
 
 Site yerel sunucuda ve tarayıcıda çalıştırılarak tarafımdan denendi. Hazır şablon kullanılmamış, başka bir öğrencinin ya da internetteki bir projenin kodu kopyalanmamıştır.
