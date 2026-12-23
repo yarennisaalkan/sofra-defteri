@@ -299,10 +299,10 @@
     }
    ],
    "steps": [
-    "Tarhanayı sıcak suyun 1 su bardağında 10 dakika bekletin.",
+    "Sıcak suyun 1 su bardağını ayırıp tarhanayı içinde 10 dakika bekletin.",
     "Tereyağında salçayı kavurun, kalan suyu ekleyin.",
     "Tarhanayı topaklanmaması için çırparak ekleyin.",
-    "Kısık ateşte karıştırarak 10 dakika pişirin; nane ve pul biberle servis edin."
+    "Tuzunu ekleyip kısık ateşte karıştırarak 10 dakika pişirin; nane ve pul biberle servis edin."
    ],
    "tip": "Tarhanayı önceden ıslatmak topaklanmayı tamamen önler.",
    "image": "img/tarifler/tarhana-corbasi.jpg",
@@ -369,7 +369,7 @@
     "Domatesleri rendeleyin.",
     "Tereyağında unu kavurun, salçayı ekleyin.",
     "Domates ve sıcak suyu ekleyip 15 dakika pişirin.",
-    "Sütü yavaşça ekleyip bir taşım kaynatın, tuzunu ayarlayın.",
+    "Sütü yavaşça ekleyip bir taşım kaynatın, tuz ve karabiberle tatlandırın.",
     "Kaselere paylaştırıp üzerine kaşar serpin."
    ],
    "tip": "Domatesler ekşiyse bir tutam şeker dengeyi kurar.",
@@ -439,11 +439,11 @@
     }
    ],
    "steps": [
-    "Patlıcanları alacalı soyup tuzlu suda 20 dakika bekletin, kurulayıp kızartın.",
+    "Patlıcanları alacalı soyup tuzlu suda 20 dakika bekletin, kurulayıp sıvı yağda kızartın.",
     "Soğanı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin.",
     "Sarımsak, biber ve küp domatesi ekleyin; tuz ve karabiberle tatlandırın.",
     "Patlıcanların ortasını kaşıkla açıp harcı doldurun, üzerine domates ve biber dilimi koyun.",
-    "Salçalı sıcak suyu tepsiye dökün, 180 derece fırında 25 dakika pişirin."
+    "Salçalı sıcak suyu tepsiye dökün, 180 derece fırında 25 dakika pişirin; kıyılmış maydanozla servis edin."
    ],
    "tip": "Patlıcanı kızartmak yerine fırınlarsanız daha hafif bir karnıyarık elde edersiniz.",
    "image": "img/tarifler/karniyarik.jpg",
@@ -1207,7 +1207,7 @@
     "Soğan, domates ve biberi robottan geçirip kıyma, salça ve baharatlarla yoğurun.",
     "Hamuru ceviz büyüklüğünde bezelere ayırıp ince açın.",
     "Harcı hamurun her yerine ince bir tabaka hâlinde yayın.",
-    "En yüksek ısıdaki fırında 6–8 dakika pişirin."
+    "En yüksek ısıdaki fırında 6–8 dakika pişirin; maydanoz ve limonla servis edin."
    ],
    "tip": "Fırın tepsisini önceden ısıtmak tabanın çıtır olmasını sağlar.",
    "image": "img/tarifler/lahmacun.jpg",
@@ -1290,7 +1290,7 @@
    "difficulty": "Kolay",
    "region": "İç Anadolu",
    "wikiTitle": "Gözleme",
-   "summary": "Sacda pişmiş, içi peynirli ve maydanozlu; köy kahvaltılarının efsanesi.",
+   "summary": "Sacda ya da tavada pişen, içi peynirli ve maydanozlu; köy kahvaltılarının efsanesi.",
    "ingredients": [
     {
      "amount": 3,
@@ -2094,7 +2094,7 @@
    "steps": [
     "Biberleri ince doğrayıp tereyağında yumuşatın.",
     "Rendelenmiş domatesi ekleyip suyunu çekene kadar pişirin.",
-    "Yumurtaları kırıp hafifçe karıştırın.",
+    "Yumurtaları kırın, tuz ve pul biber ekleyip hafifçe karıştırın.",
     "Yumurta istediğiniz kıvama gelince tavada servis edin."
    ],
    "tip": "Yumurtayı çok karıştırmayın; menemen kremamsı kalmalı.",
@@ -2337,7 +2337,7 @@
    ],
    "steps": [
     "Kabakları rendeleyip suyunu iyice sıkın.",
-    "Yumurta, un, peynir ve doğranmış otlarla karıştırın.",
+    "Yumurta, un, peynir, doğranmış otlar, tuz ve karabiberle karıştırın.",
     "Kızgın yağa kaşıkla bırakıp iki yüzünü de kızartın.",
     "Kâğıt havluya alıp sarımsaklı yoğurtla servis edin."
    ],
